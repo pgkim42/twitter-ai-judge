@@ -1,0 +1,6028 @@
+{
+  "dataset": "Sentiment140",
+  "archiveUrl": "https://cs.stanford.edu/people/alecmgo/trainingandtestdata.zip",
+  "archiveSha256": "004a3772c8a7ff9bbfeb875880f47f0679d93fc63e5cf9cff72d54a8a6162e57",
+  "archiveMember": "training.1600000.processed.noemoticon.csv",
+  "language": "English collection filter documented by Sentiment140 authors; no per-tweet language relabeling",
+  "sampling": "First 1,000 nonempty tweets with distinct authors, tweet IDs and normalized text in a seeded random order; exclude text also present in the original benchmark",
+  "sampleSeed": 42,
+  "sourceRows": 1600000,
+  "uniqueAuthors": 1000,
+  "year": 2009,
+  "sentimentBreakdown": {
+    "negative": 498,
+    "positive": 502
+  },
+  "classifier": "character TF-IDF 3\u20135 grams + logistic regression",
+  "trainingRows": 7086,
+  "sklearnVersion": "1.8.0",
+  "frozenThreshold": 0.7244798953590166,
+  "frozenPolicyReport": "badge-zero-fpr-full.json",
+  "originalTestReproduced": true,
+  "humanProxyTotal": 1000,
+  "suspectedAi": 7,
+  "unlabeled": 993,
+  "observedBadgeRateOnHumanProxy": 0.007,
+  "rows": [
+    {
+      "sourceRow": 1340976,
+      "tweetId": "2031179036",
+      "score": 0.3853757635194175,
+      "badge": false
+    },
+    {
+      "sourceRow": 233479,
+      "tweetId": "1979380133",
+      "score": 0.264905506352243,
+      "badge": false
+    },
+    {
+      "sourceRow": 52452,
+      "tweetId": "1679721075",
+      "score": 0.41867407043054394,
+      "badge": false
+    },
+    {
+      "sourceRow": 1555145,
+      "tweetId": "2185057686",
+      "score": 0.29810177400465865,
+      "badge": false
+    },
+    {
+      "sourceRow": 576779,
+      "tweetId": "2212060976",
+      "score": 0.27519607753072894,
+      "badge": false
+    },
+    {
+      "sourceRow": 513576,
+      "tweetId": "2190418073",
+      "score": 0.4017531813397641,
+      "badge": false
+    },
+    {
+      "sourceRow": 468107,
+      "tweetId": "2175924028",
+      "score": 0.32579165038501984,
+      "badge": false
+    },
+    {
+      "sourceRow": 292633,
+      "tweetId": "1996065320",
+      "score": 0.4053007675747085,
+      "badge": false
+    },
+    {
+      "sourceRow": 1544493,
+      "tweetId": "2181800829",
+      "score": 0.18514476386929782,
+      "badge": false
+    },
+    {
+      "sourceRow": 214948,
+      "tweetId": "1975352971",
+      "score": 0.3232633516072836,
+      "badge": false
+    },
+    {
+      "sourceRow": 1419142,
+      "tweetId": "2057906070",
+      "score": 0.49876489862509704,
+      "badge": false
+    },
+    {
+      "sourceRow": 1553293,
+      "tweetId": "2184601469",
+      "score": 0.3950570271568214,
+      "badge": false
+    },
+    {
+      "sourceRow": 1143717,
+      "tweetId": "1977494899",
+      "score": 0.27289747239630363,
+      "badge": false
+    },
+    {
+      "sourceRow": 182324,
+      "tweetId": "1967111619",
+      "score": 0.3793419469709247,
+      "badge": false
+    },
+    {
+      "sourceRow": 1238353,
+      "tweetId": "1993248431",
+      "score": 0.42782369550492855,
+      "badge": false
+    },
+    {
+      "sourceRow": 884835,
+      "tweetId": "1686373974",
+      "score": 0.16637870249615533,
+      "badge": false
+    },
+    {
+      "sourceRow": 66654,
+      "tweetId": "1691900799",
+      "score": 0.4297518008997104,
+      "badge": false
+    },
+    {
+      "sourceRow": 62490,
+      "tweetId": "1687120815",
+      "score": 0.211357385789871,
+      "badge": false
+    },
+    {
+      "sourceRow": 196494,
+      "tweetId": "1970730660",
+      "score": 0.3602949532098896,
+      "badge": false
+    },
+    {
+      "sourceRow": 458518,
+      "tweetId": "2071915688",
+      "score": 0.4620744151210137,
+      "badge": false
+    },
+    {
+      "sourceRow": 487926,
+      "tweetId": "2182313820",
+      "score": 0.27074971514195123,
+      "badge": false
+    },
+    {
+      "sourceRow": 1059807,
+      "tweetId": "1963308619",
+      "score": 0.2692249035881138,
+      "badge": false
+    },
+    {
+      "sourceRow": 1262525,
+      "tweetId": "1998858731",
+      "score": 0.1290510881839984,
+      "badge": false
+    },
+    {
+      "sourceRow": 55650,
+      "tweetId": "1685151188",
+      "score": 0.47521592605381213,
+      "badge": false
+    },
+    {
+      "sourceRow": 1177017,
+      "tweetId": "1981343555",
+      "score": 0.46594114162612327,
+      "badge": false
+    },
+    {
+      "sourceRow": 416993,
+      "tweetId": "2061430970",
+      "score": 0.2862831184730508,
+      "badge": false
+    },
+    {
+      "sourceRow": 1501602,
+      "tweetId": "2071497743",
+      "score": 0.2956073780865859,
+      "badge": false
+    },
+    {
+      "sourceRow": 1362907,
+      "tweetId": "2049404922",
+      "score": 0.33940110544074614,
+      "badge": false
+    },
+    {
+      "sourceRow": 1470786,
+      "tweetId": "2065103495",
+      "score": 0.6160368505998136,
+      "badge": false
+    },
+    {
+      "sourceRow": 1142826,
+      "tweetId": "1977353132",
+      "score": 0.48496932785606617,
+      "badge": false
+    },
+    {
+      "sourceRow": 879797,
+      "tweetId": "1685518005",
+      "score": 0.33575833815328554,
+      "badge": false
+    },
+    {
+      "sourceRow": 462298,
+      "tweetId": "2174657297",
+      "score": 0.4146819906938672,
+      "badge": false
+    },
+    {
+      "sourceRow": 942060,
+      "tweetId": "1794467316",
+      "score": 0.2200420139596865,
+      "badge": false
+    },
+    {
+      "sourceRow": 1235780,
+      "tweetId": "1992668631",
+      "score": 0.28222043714389805,
+      "badge": false
+    },
+    {
+      "sourceRow": 583409,
+      "tweetId": "2214935270",
+      "score": 0.27042808497323667,
+      "badge": false
+    },
+    {
+      "sourceRow": 13629,
+      "tweetId": "1553330488",
+      "score": 0.35593960302648303,
+      "badge": false
+    },
+    {
+      "sourceRow": 1591335,
+      "tweetId": "2191547052",
+      "score": 0.19116277314502209,
+      "badge": false
+    },
+    {
+      "sourceRow": 334830,
+      "tweetId": "2013657461",
+      "score": 0.24407642111450722,
+      "badge": false
+    },
+    {
+      "sourceRow": 1464105,
+      "tweetId": "2064200718",
+      "score": 0.27463111060169404,
+      "badge": false
+    },
+    {
+      "sourceRow": 886287,
+      "tweetId": "1686686039",
+      "score": 0.2648398307206074,
+      "badge": false
+    },
+    {
+      "sourceRow": 713558,
+      "tweetId": "2258866386",
+      "score": 0.47713467765879464,
+      "badge": false
+    },
+    {
+      "sourceRow": 582739,
+      "tweetId": "2214718984",
+      "score": 0.27573016677541906,
+      "badge": false
+    },
+    {
+      "sourceRow": 326065,
+      "tweetId": "2007960669",
+      "score": 0.31806599890420456,
+      "badge": false
+    },
+    {
+      "sourceRow": 451546,
+      "tweetId": "2069796285",
+      "score": 0.34461069620892704,
+      "badge": false
+    },
+    {
+      "sourceRow": 705890,
+      "tweetId": "2256512875",
+      "score": 0.2419120123725802,
+      "badge": false
+    },
+    {
+      "sourceRow": 214351,
+      "tweetId": "1975216271",
+      "score": 0.32569440715502024,
+      "badge": false
+    },
+    {
+      "sourceRow": 194503,
+      "tweetId": "1970302162",
+      "score": 0.42809936916439484,
+      "badge": false
+    },
+    {
+      "sourceRow": 796766,
+      "tweetId": "2327904806",
+      "score": 0.3370194809486341,
+      "badge": false
+    },
+    {
+      "sourceRow": 202829,
+      "tweetId": "1972216947",
+      "score": 0.20839442563513888,
+      "badge": false
+    },
+    {
+      "sourceRow": 752835,
+      "tweetId": "2286673936",
+      "score": 0.3378395496935505,
+      "badge": false
+    },
+    {
+      "sourceRow": 721328,
+      "tweetId": "2261159795",
+      "score": 0.3638500933549036,
+      "badge": false
+    },
+    {
+      "sourceRow": 1266106,
+      "tweetId": "1999587745",
+      "score": 0.3050573236084033,
+      "badge": false
+    },
+    {
+      "sourceRow": 554741,
+      "tweetId": "2203912826",
+      "score": 0.2537005531615683,
+      "badge": false
+    },
+    {
+      "sourceRow": 91123,
+      "tweetId": "1759347120",
+      "score": 0.15729182040246711,
+      "badge": false
+    },
+    {
+      "sourceRow": 1530359,
+      "tweetId": "2177761762",
+      "score": 0.09831891101554159,
+      "badge": false
+    },
+    {
+      "sourceRow": 963484,
+      "tweetId": "1827445184",
+      "score": 0.43849658183152695,
+      "badge": false
+    },
+    {
+      "sourceRow": 1124552,
+      "tweetId": "1974691262",
+      "score": 0.20598150489891373,
+      "badge": false
+    },
+    {
+      "sourceRow": 261780,
+      "tweetId": "1986003313",
+      "score": 0.42747680665813725,
+      "badge": false
+    },
+    {
+      "sourceRow": 793845,
+      "tweetId": "2326766005",
+      "score": 0.43915633606292087,
+      "badge": false
+    },
+    {
+      "sourceRow": 165256,
+      "tweetId": "1960709931",
+      "score": 0.6059906741329661,
+      "badge": false
+    },
+    {
+      "sourceRow": 1157714,
+      "tweetId": "1979206822",
+      "score": 0.3853110994509333,
+      "badge": false
+    },
+    {
+      "sourceRow": 614840,
+      "tweetId": "2226049264",
+      "score": 0.21443265545544668,
+      "badge": false
+    },
+    {
+      "sourceRow": 1318354,
+      "tweetId": "2014361806",
+      "score": 0.5563184685161253,
+      "badge": false
+    },
+    {
+      "sourceRow": 1297130,
+      "tweetId": "2004432778",
+      "score": 0.5031473335931474,
+      "badge": false
+    },
+    {
+      "sourceRow": 758404,
+      "tweetId": "2295728038",
+      "score": 0.4986388433714355,
+      "badge": false
+    },
+    {
+      "sourceRow": 1210796,
+      "tweetId": "1989085004",
+      "score": 0.21184741475760804,
+      "badge": false
+    },
+    {
+      "sourceRow": 403259,
+      "tweetId": "2058129130",
+      "score": 0.30172736822354324,
+      "badge": false
+    },
+    {
+      "sourceRow": 1477595,
+      "tweetId": "2066321218",
+      "score": 0.566762911037292,
+      "badge": false
+    },
+    {
+      "sourceRow": 145868,
+      "tweetId": "1882327638",
+      "score": 0.2973471932820285,
+      "badge": false
+    },
+    {
+      "sourceRow": 96101,
+      "tweetId": "1792474937",
+      "score": 0.37421083494795865,
+      "badge": false
+    },
+    {
+      "sourceRow": 1386770,
+      "tweetId": "2052865346",
+      "score": 0.28646914232079446,
+      "badge": false
+    },
+    {
+      "sourceRow": 477938,
+      "tweetId": "2178379801",
+      "score": 0.3899298594588411,
+      "badge": false
+    },
+    {
+      "sourceRow": 606891,
+      "tweetId": "2222766591",
+      "score": 0.5117558741725344,
+      "badge": false
+    },
+    {
+      "sourceRow": 167336,
+      "tweetId": "1961642994",
+      "score": 0.4390518406887216,
+      "badge": false
+    },
+    {
+      "sourceRow": 488198,
+      "tweetId": "2182499087",
+      "score": 0.3602219547258777,
+      "badge": false
+    },
+    {
+      "sourceRow": 211816,
+      "tweetId": "1974586333",
+      "score": 0.26398694350379065,
+      "badge": false
+    },
+    {
+      "sourceRow": 797183,
+      "tweetId": "2328057583",
+      "score": 0.33606961010387143,
+      "badge": false
+    },
+    {
+      "sourceRow": 582953,
+      "tweetId": "2214790428",
+      "score": 0.3838636882321229,
+      "badge": false
+    },
+    {
+      "sourceRow": 950871,
+      "tweetId": "1824111069",
+      "score": 0.42358728731116024,
+      "badge": false
+    },
+    {
+      "sourceRow": 1333127,
+      "tweetId": "2016365279",
+      "score": 0.1707941461963809,
+      "badge": false
+    },
+    {
+      "sourceRow": 765109,
+      "tweetId": "2299269756",
+      "score": 0.37825691703674136,
+      "badge": false
+    },
+    {
+      "sourceRow": 341111,
+      "tweetId": "2014977302",
+      "score": 0.577273255334624,
+      "badge": false
+    },
+    {
+      "sourceRow": 776326,
+      "tweetId": "2322108141",
+      "score": 0.35120008393596314,
+      "badge": false
+    },
+    {
+      "sourceRow": 745057,
+      "tweetId": "2282107229",
+      "score": 0.32981312088598647,
+      "badge": false
+    },
+    {
+      "sourceRow": 439369,
+      "tweetId": "2066419762",
+      "score": 0.47802216001042763,
+      "badge": false
+    },
+    {
+      "sourceRow": 1405460,
+      "tweetId": "2055196785",
+      "score": 0.2167948535217765,
+      "badge": false
+    },
+    {
+      "sourceRow": 559894,
+      "tweetId": "2205073847",
+      "score": 0.6082756741928738,
+      "badge": false
+    },
+    {
+      "sourceRow": 1471824,
+      "tweetId": "2065280970",
+      "score": 0.3107029095835721,
+      "badge": false
+    },
+    {
+      "sourceRow": 1433504,
+      "tweetId": "2060455901",
+      "score": 0.3123942578467527,
+      "badge": false
+    },
+    {
+      "sourceRow": 1359029,
+      "tweetId": "2048348254",
+      "score": 0.34157677732454944,
+      "badge": false
+    },
+    {
+      "sourceRow": 149742,
+      "tweetId": "1883530207",
+      "score": 0.1915135559538575,
+      "badge": false
+    },
+    {
+      "sourceRow": 1277441,
+      "tweetId": "2001321723",
+      "score": 0.15672384485667462,
+      "badge": false
+    },
+    {
+      "sourceRow": 1331646,
+      "tweetId": "2016037019",
+      "score": 0.19169119733310847,
+      "badge": false
+    },
+    {
+      "sourceRow": 358904,
+      "tweetId": "2045491161",
+      "score": 0.5970078238465251,
+      "badge": false
+    },
+    {
+      "sourceRow": 1120173,
+      "tweetId": "1973898047",
+      "score": 0.2725260972894697,
+      "badge": false
+    },
+    {
+      "sourceRow": 1529090,
+      "tweetId": "2177503478",
+      "score": 0.23002045966775495,
+      "badge": false
+    },
+    {
+      "sourceRow": 513406,
+      "tweetId": "2190378427",
+      "score": 0.20196286914776354,
+      "badge": false
+    },
+    {
+      "sourceRow": 342680,
+      "tweetId": "2015306274",
+      "score": 0.14914916031143022,
+      "badge": false
+    },
+    {
+      "sourceRow": 969430,
+      "tweetId": "1827946898",
+      "score": 0.30530113913835866,
+      "badge": false
+    },
+    {
+      "sourceRow": 795776,
+      "tweetId": "2327497576",
+      "score": 0.23258729849710708,
+      "badge": false
+    },
+    {
+      "sourceRow": 566122,
+      "tweetId": "2206739550",
+      "score": 0.32942826592359153,
+      "badge": false
+    },
+    {
+      "sourceRow": 1342177,
+      "tweetId": "2032606720",
+      "score": 0.22932756000325583,
+      "badge": false
+    },
+    {
+      "sourceRow": 1443181,
+      "tweetId": "2062091207",
+      "score": 0.2791650839666293,
+      "badge": false
+    },
+    {
+      "sourceRow": 1168009,
+      "tweetId": "1980109867",
+      "score": 0.21547166316192926,
+      "badge": false
+    },
+    {
+      "sourceRow": 460567,
+      "tweetId": "2072477658",
+      "score": 0.48372291445461113,
+      "badge": false
+    },
+    {
+      "sourceRow": 1435741,
+      "tweetId": "2060856777",
+      "score": 0.39988699368158337,
+      "badge": false
+    },
+    {
+      "sourceRow": 680071,
+      "tweetId": "2249397046",
+      "score": 0.16767799076503728,
+      "badge": false
+    },
+    {
+      "sourceRow": 117311,
+      "tweetId": "1827614669",
+      "score": 0.481150509766728,
+      "badge": false
+    },
+    {
+      "sourceRow": 480349,
+      "tweetId": "2179203435",
+      "score": 0.3913943728475544,
+      "badge": false
+    },
+    {
+      "sourceRow": 67320,
+      "tweetId": "1692284379",
+      "score": 0.3151395710885178,
+      "badge": false
+    },
+    {
+      "sourceRow": 661553,
+      "tweetId": "2243233140",
+      "score": 0.4319794269425701,
+      "badge": false
+    },
+    {
+      "sourceRow": 841304,
+      "tweetId": "1562362515",
+      "score": 0.6073608705008181,
+      "badge": false
+    },
+    {
+      "sourceRow": 561494,
+      "tweetId": "2205435536",
+      "score": 0.27338244881008583,
+      "badge": false
+    },
+    {
+      "sourceRow": 138808,
+      "tweetId": "1880651925",
+      "score": 0.610890066248918,
+      "badge": false
+    },
+    {
+      "sourceRow": 442464,
+      "tweetId": "2067288045",
+      "score": 0.48244195569915943,
+      "badge": false
+    },
+    {
+      "sourceRow": 1189463,
+      "tweetId": "1983537964",
+      "score": 0.5408014073081033,
+      "badge": false
+    },
+    {
+      "sourceRow": 1505576,
+      "tweetId": "2072408739",
+      "score": 0.26287301601029806,
+      "badge": false
+    },
+    {
+      "sourceRow": 659928,
+      "tweetId": "2242383603",
+      "score": 0.4676219773797531,
+      "badge": false
+    },
+    {
+      "sourceRow": 445911,
+      "tweetId": "2068257566",
+      "score": 0.3108137515841572,
+      "badge": false
+    },
+    {
+      "sourceRow": 1374555,
+      "tweetId": "2051457487",
+      "score": 0.25300595576809504,
+      "badge": false
+    },
+    {
+      "sourceRow": 1046964,
+      "tweetId": "1957720530",
+      "score": 0.26595743888737744,
+      "badge": false
+    },
+    {
+      "sourceRow": 829701,
+      "tweetId": "1557206029",
+      "score": 0.17913955123639413,
+      "badge": false
+    },
+    {
+      "sourceRow": 1348159,
+      "tweetId": "2044793269",
+      "score": 0.33492686008720834,
+      "badge": false
+    },
+    {
+      "sourceRow": 962283,
+      "tweetId": "1827341593",
+      "score": 0.07748831723237008,
+      "badge": false
+    },
+    {
+      "sourceRow": 299624,
+      "tweetId": "1998060018",
+      "score": 0.63212833821143,
+      "badge": false
+    },
+    {
+      "sourceRow": 555494,
+      "tweetId": "2204078676",
+      "score": 0.4001730187303103,
+      "badge": false
+    },
+    {
+      "sourceRow": 292827,
+      "tweetId": "1996128826",
+      "score": 0.28179411304921226,
+      "badge": false
+    },
+    {
+      "sourceRow": 517216,
+      "tweetId": "2191248633",
+      "score": 0.3454933733808226,
+      "badge": false
+    },
+    {
+      "sourceRow": 1562356,
+      "tweetId": "2186812578",
+      "score": 0.3777748035224716,
+      "badge": false
+    },
+    {
+      "sourceRow": 1177275,
+      "tweetId": "1981391588",
+      "score": 0.41227508599754314,
+      "badge": false
+    },
+    {
+      "sourceRow": 1130318,
+      "tweetId": "1975677513",
+      "score": 0.3096869657368456,
+      "badge": false
+    },
+    {
+      "sourceRow": 551010,
+      "tweetId": "2203054715",
+      "score": 0.39603075043740577,
+      "badge": false
+    },
+    {
+      "sourceRow": 1566602,
+      "tweetId": "2187816964",
+      "score": 0.21920781704288414,
+      "badge": false
+    },
+    {
+      "sourceRow": 1225966,
+      "tweetId": "1990768330",
+      "score": 0.3022357159235595,
+      "badge": false
+    },
+    {
+      "sourceRow": 898491,
+      "tweetId": "1693609806",
+      "score": 0.2664038725807137,
+      "badge": false
+    },
+    {
+      "sourceRow": 1223758,
+      "tweetId": "1990457851",
+      "score": 0.28316171995917383,
+      "badge": false
+    },
+    {
+      "sourceRow": 837604,
+      "tweetId": "1558823826",
+      "score": 0.23782692164534996,
+      "badge": false
+    },
+    {
+      "sourceRow": 759162,
+      "tweetId": "2296066287",
+      "score": 0.45905485895275205,
+      "badge": false
+    },
+    {
+      "sourceRow": 459949,
+      "tweetId": "2072305434",
+      "score": 0.16278662719617346,
+      "badge": false
+    },
+    {
+      "sourceRow": 290103,
+      "tweetId": "1995233356",
+      "score": 0.3355147280754065,
+      "badge": false
+    },
+    {
+      "sourceRow": 1068555,
+      "tweetId": "1965722922",
+      "score": 0.5310188759642442,
+      "badge": false
+    },
+    {
+      "sourceRow": 1034978,
+      "tweetId": "1956091950",
+      "score": 0.36861225966517636,
+      "badge": false
+    },
+    {
+      "sourceRow": 190651,
+      "tweetId": "1969404006",
+      "score": 0.21629601436356513,
+      "badge": false
+    },
+    {
+      "sourceRow": 1584991,
+      "tweetId": "2190629377",
+      "score": 0.3183740835212455,
+      "badge": false
+    },
+    {
+      "sourceRow": 98811,
+      "tweetId": "1793412882",
+      "score": 0.4517287376598618,
+      "badge": false
+    },
+    {
+      "sourceRow": 229951,
+      "tweetId": "1978624213",
+      "score": 0.3394170255517838,
+      "badge": false
+    },
+    {
+      "sourceRow": 320532,
+      "tweetId": "2003416863",
+      "score": 0.14118909348526218,
+      "badge": false
+    },
+    {
+      "sourceRow": 1315850,
+      "tweetId": "2014081316",
+      "score": 0.3702089174457825,
+      "badge": false
+    },
+    {
+      "sourceRow": 335507,
+      "tweetId": "2013809194",
+      "score": 0.15561129987510589,
+      "badge": false
+    },
+    {
+      "sourceRow": 1427073,
+      "tweetId": "2059331766",
+      "score": 0.15225512869674745,
+      "badge": false
+    },
+    {
+      "sourceRow": 885334,
+      "tweetId": "1686469170",
+      "score": 0.32130865218283744,
+      "badge": false
+    },
+    {
+      "sourceRow": 1250761,
+      "tweetId": "1996358333",
+      "score": 0.2810322073523013,
+      "badge": false
+    },
+    {
+      "sourceRow": 133228,
+      "tweetId": "1835950925",
+      "score": 0.575543659925697,
+      "badge": false
+    },
+    {
+      "sourceRow": 806916,
+      "tweetId": "1468901790",
+      "score": 0.2602306882700395,
+      "badge": false
+    },
+    {
+      "sourceRow": 800314,
+      "tweetId": "1467881023",
+      "score": 0.23346019272560628,
+      "badge": false
+    },
+    {
+      "sourceRow": 1249669,
+      "tweetId": "1996130495",
+      "score": 0.37634161668087746,
+      "badge": false
+    },
+    {
+      "sourceRow": 981572,
+      "tweetId": "1834124878",
+      "score": 0.5206697845906881,
+      "badge": false
+    },
+    {
+      "sourceRow": 1109634,
+      "tweetId": "1971924223",
+      "score": 0.18862866126884373,
+      "badge": false
+    },
+    {
+      "sourceRow": 527254,
+      "tweetId": "2194586041",
+      "score": 0.2648231028309847,
+      "badge": false
+    },
+    {
+      "sourceRow": 1160199,
+      "tweetId": "1979410199",
+      "score": 0.20704482847136602,
+      "badge": false
+    },
+    {
+      "sourceRow": 24078,
+      "tweetId": "1557896168",
+      "score": 0.22769944296622988,
+      "badge": false
+    },
+    {
+      "sourceRow": 1426658,
+      "tweetId": "2059265156",
+      "score": 0.7990380858478844,
+      "badge": true
+    },
+    {
+      "sourceRow": 1511464,
+      "tweetId": "2175094306",
+      "score": 0.18926633588511405,
+      "badge": false
+    },
+    {
+      "sourceRow": 240233,
+      "tweetId": "1980833017",
+      "score": 0.4587472624950343,
+      "badge": false
+    },
+    {
+      "sourceRow": 1429651,
+      "tweetId": "2059778421",
+      "score": 0.46314067422622845,
+      "badge": false
+    },
+    {
+      "sourceRow": 1126109,
+      "tweetId": "1974975834",
+      "score": 0.31455403887147493,
+      "badge": false
+    },
+    {
+      "sourceRow": 1574705,
+      "tweetId": "2189280817",
+      "score": 0.21640625441825556,
+      "badge": false
+    },
+    {
+      "sourceRow": 559573,
+      "tweetId": "2205008085",
+      "score": 0.388825630233648,
+      "badge": false
+    },
+    {
+      "sourceRow": 1344195,
+      "tweetId": "2039844557",
+      "score": 0.42937379629348565,
+      "badge": false
+    },
+    {
+      "sourceRow": 713400,
+      "tweetId": "2258826370",
+      "score": 0.20067231009356254,
+      "badge": false
+    },
+    {
+      "sourceRow": 233942,
+      "tweetId": "1979481640",
+      "score": 0.31250326864682776,
+      "badge": false
+    },
+    {
+      "sourceRow": 615515,
+      "tweetId": "2226304901",
+      "score": 0.36236270678807464,
+      "badge": false
+    },
+    {
+      "sourceRow": 911769,
+      "tweetId": "1752053896",
+      "score": 0.33268234080302495,
+      "badge": false
+    },
+    {
+      "sourceRow": 331681,
+      "tweetId": "2012815527",
+      "score": 0.319843878584167,
+      "badge": false
+    },
+    {
+      "sourceRow": 951528,
+      "tweetId": "1824265997",
+      "score": 0.5501244625657351,
+      "badge": false
+    },
+    {
+      "sourceRow": 6806,
+      "tweetId": "1469559995",
+      "score": 0.5046541207161167,
+      "badge": false
+    },
+    {
+      "sourceRow": 1514337,
+      "tweetId": "2175469370",
+      "score": 0.07754486982686215,
+      "badge": false
+    },
+    {
+      "sourceRow": 1509280,
+      "tweetId": "2174781789",
+      "score": 0.17174281916988893,
+      "badge": false
+    },
+    {
+      "sourceRow": 552367,
+      "tweetId": "2203382920",
+      "score": 0.2450529177715793,
+      "badge": false
+    },
+    {
+      "sourceRow": 1049806,
+      "tweetId": "1960524519",
+      "score": 0.2828380491892115,
+      "badge": false
+    },
+    {
+      "sourceRow": 1597951,
+      "tweetId": "2193055258",
+      "score": 0.483701009150617,
+      "badge": false
+    },
+    {
+      "sourceRow": 374661,
+      "tweetId": "2051286810",
+      "score": 0.20184524124219996,
+      "badge": false
+    },
+    {
+      "sourceRow": 1064686,
+      "tweetId": "1964774267",
+      "score": 0.24653550695861606,
+      "badge": false
+    },
+    {
+      "sourceRow": 223160,
+      "tweetId": "1977152501",
+      "score": 0.2887418534129779,
+      "badge": false
+    },
+    {
+      "sourceRow": 1311350,
+      "tweetId": "2013458712",
+      "score": 0.22882803470342758,
+      "badge": false
+    },
+    {
+      "sourceRow": 625885,
+      "tweetId": "2230395714",
+      "score": 0.5704911010678901,
+      "badge": false
+    },
+    {
+      "sourceRow": 1339975,
+      "tweetId": "2018882212",
+      "score": 0.15466634103691287,
+      "badge": false
+    },
+    {
+      "sourceRow": 1064647,
+      "tweetId": "1964772813",
+      "score": 0.3890827117206851,
+      "badge": false
+    },
+    {
+      "sourceRow": 1277104,
+      "tweetId": "2001280932",
+      "score": 0.36181835809536306,
+      "badge": false
+    },
+    {
+      "sourceRow": 417147,
+      "tweetId": "2061469089",
+      "score": 0.428107910574814,
+      "badge": false
+    },
+    {
+      "sourceRow": 320528,
+      "tweetId": "2003416447",
+      "score": 0.7282907574798928,
+      "badge": true
+    },
+    {
+      "sourceRow": 784155,
+      "tweetId": "2324094081",
+      "score": 0.5270241682486176,
+      "badge": false
+    },
+    {
+      "sourceRow": 1599102,
+      "tweetId": "2193345242",
+      "score": 0.17104717785499451,
+      "badge": false
+    },
+    {
+      "sourceRow": 338793,
+      "tweetId": "2014507530",
+      "score": 0.34872625874871743,
+      "badge": false
+    },
+    {
+      "sourceRow": 1131160,
+      "tweetId": "1975816395",
+      "score": 0.4403665336962994,
+      "badge": false
+    },
+    {
+      "sourceRow": 1112233,
+      "tweetId": "1972367413",
+      "score": 0.1503827845129434,
+      "badge": false
+    },
+    {
+      "sourceRow": 1200,
+      "tweetId": "1468106339",
+      "score": 0.2551731635424694,
+      "badge": false
+    },
+    {
+      "sourceRow": 1256078,
+      "tweetId": "1997401105",
+      "score": 0.3143168052413152,
+      "badge": false
+    },
+    {
+      "sourceRow": 679805,
+      "tweetId": "2249329947",
+      "score": 0.23360201741556766,
+      "badge": false
+    },
+    {
+      "sourceRow": 1024681,
+      "tweetId": "1883324542",
+      "score": 0.1741424345252789,
+      "badge": false
+    },
+    {
+      "sourceRow": 40846,
+      "tweetId": "1573889859",
+      "score": 0.1567437228701876,
+      "badge": false
+    },
+    {
+      "sourceRow": 234604,
+      "tweetId": "1979620576",
+      "score": 0.29827499020637693,
+      "badge": false
+    },
+    {
+      "sourceRow": 761226,
+      "tweetId": "2297156886",
+      "score": 0.10197320371669101,
+      "badge": false
+    },
+    {
+      "sourceRow": 644904,
+      "tweetId": "2236143631",
+      "score": 0.23240784659536198,
+      "badge": false
+    },
+    {
+      "sourceRow": 502168,
+      "tweetId": "2187435665",
+      "score": 0.2500584992552142,
+      "badge": false
+    },
+    {
+      "sourceRow": 121478,
+      "tweetId": "1833522632",
+      "score": 0.30168144242865413,
+      "badge": false
+    },
+    {
+      "sourceRow": 505145,
+      "tweetId": "2188315917",
+      "score": 0.373200702674021,
+      "badge": false
+    },
+    {
+      "sourceRow": 1189834,
+      "tweetId": "1983606162",
+      "score": 0.21398925564503884,
+      "badge": false
+    },
+    {
+      "sourceRow": 165166,
+      "tweetId": "1960659700",
+      "score": 0.17958458135857389,
+      "badge": false
+    },
+    {
+      "sourceRow": 179629,
+      "tweetId": "1966309510",
+      "score": 0.5450908983264485,
+      "badge": false
+    },
+    {
+      "sourceRow": 1534922,
+      "tweetId": "2178885611",
+      "score": 0.11807396552436554,
+      "badge": false
+    },
+    {
+      "sourceRow": 1019196,
+      "tweetId": "1882145800",
+      "score": 0.6159031087563693,
+      "badge": false
+    },
+    {
+      "sourceRow": 145150,
+      "tweetId": "1882139248",
+      "score": 0.07823523653190578,
+      "badge": false
+    },
+    {
+      "sourceRow": 1595099,
+      "tweetId": "2192293523",
+      "score": 0.19940495659692004,
+      "badge": false
+    },
+    {
+      "sourceRow": 1117166,
+      "tweetId": "1973366550",
+      "score": 0.5457023524353939,
+      "badge": false
+    },
+    {
+      "sourceRow": 263739,
+      "tweetId": "1986637842",
+      "score": 0.34585360531347387,
+      "badge": false
+    },
+    {
+      "sourceRow": 269257,
+      "tweetId": "1989579845",
+      "score": 0.39971287040815007,
+      "badge": false
+    },
+    {
+      "sourceRow": 1383598,
+      "tweetId": "2052580618",
+      "score": 0.37134024220203027,
+      "badge": false
+    },
+    {
+      "sourceRow": 996740,
+      "tweetId": "1835941270",
+      "score": 0.43510248923595723,
+      "badge": false
+    },
+    {
+      "sourceRow": 1153022,
+      "tweetId": "1978777670",
+      "score": 0.18799386947419036,
+      "badge": false
+    },
+    {
+      "sourceRow": 346297,
+      "tweetId": "2016123068",
+      "score": 0.39924842075745526,
+      "badge": false
+    },
+    {
+      "sourceRow": 555865,
+      "tweetId": "2204156907",
+      "score": 0.43932210486667406,
+      "badge": false
+    },
+    {
+      "sourceRow": 1106613,
+      "tweetId": "1971453625",
+      "score": 0.11279318238734312,
+      "badge": false
+    },
+    {
+      "sourceRow": 1272120,
+      "tweetId": "2000656438",
+      "score": 0.336727276892062,
+      "badge": false
+    },
+    {
+      "sourceRow": 887385,
+      "tweetId": "1686983682",
+      "score": 0.3403737603787639,
+      "badge": false
+    },
+    {
+      "sourceRow": 444174,
+      "tweetId": "2067758116",
+      "score": 0.16044149063767463,
+      "badge": false
+    },
+    {
+      "sourceRow": 1130986,
+      "tweetId": "1975786139",
+      "score": 0.3800391849189512,
+      "badge": false
+    },
+    {
+      "sourceRow": 1583906,
+      "tweetId": "2190491009",
+      "score": 0.28569628977741496,
+      "badge": false
+    },
+    {
+      "sourceRow": 1530777,
+      "tweetId": "2177882463",
+      "score": 0.33788884623451887,
+      "badge": false
+    },
+    {
+      "sourceRow": 1446758,
+      "tweetId": "2062545991",
+      "score": 0.36761565457210965,
+      "badge": false
+    },
+    {
+      "sourceRow": 421845,
+      "tweetId": "2062510725",
+      "score": 0.3773213635790943,
+      "badge": false
+    },
+    {
+      "sourceRow": 1495163,
+      "tweetId": "2069864287",
+      "score": 0.1622037030490414,
+      "badge": false
+    },
+    {
+      "sourceRow": 653717,
+      "tweetId": "2239034368",
+      "score": 0.6158583067585077,
+      "badge": false
+    },
+    {
+      "sourceRow": 836748,
+      "tweetId": "1558561375",
+      "score": 0.11282751549985337,
+      "badge": false
+    },
+    {
+      "sourceRow": 1408630,
+      "tweetId": "2055727672",
+      "score": 0.20658239681263907,
+      "badge": false
+    },
+    {
+      "sourceRow": 1362894,
+      "tweetId": "2049404445",
+      "score": 0.20572228294184253,
+      "badge": false
+    },
+    {
+      "sourceRow": 783120,
+      "tweetId": "2323835206",
+      "score": 0.19928577887194485,
+      "badge": false
+    },
+    {
+      "sourceRow": 918763,
+      "tweetId": "1753711605",
+      "score": 0.28787011446508515,
+      "badge": false
+    },
+    {
+      "sourceRow": 1085436,
+      "tweetId": "1969165140",
+      "score": 0.3000993289645924,
+      "badge": false
+    },
+    {
+      "sourceRow": 946836,
+      "tweetId": "1822828883",
+      "score": 0.32999411506664844,
+      "badge": false
+    },
+    {
+      "sourceRow": 253765,
+      "tweetId": "1984066354",
+      "score": 0.07215743547650817,
+      "badge": false
+    },
+    {
+      "sourceRow": 519896,
+      "tweetId": "2191937615",
+      "score": 0.2720662656849257,
+      "badge": false
+    },
+    {
+      "sourceRow": 471225,
+      "tweetId": "2176586185",
+      "score": 0.20194099373787713,
+      "badge": false
+    },
+    {
+      "sourceRow": 134273,
+      "tweetId": "1836213234",
+      "score": 0.3319051924775273,
+      "badge": false
+    },
+    {
+      "sourceRow": 709017,
+      "tweetId": "2257481790",
+      "score": 0.31091745879993804,
+      "badge": false
+    },
+    {
+      "sourceRow": 44113,
+      "tweetId": "1676758527",
+      "score": 0.5540767811065739,
+      "badge": false
+    },
+    {
+      "sourceRow": 1233773,
+      "tweetId": "1992232865",
+      "score": 0.4914785426348359,
+      "badge": false
+    },
+    {
+      "sourceRow": 1161658,
+      "tweetId": "1979527454",
+      "score": 0.3960550781582023,
+      "badge": false
+    },
+    {
+      "sourceRow": 482586,
+      "tweetId": "2180059797",
+      "score": 0.3295194833415491,
+      "badge": false
+    },
+    {
+      "sourceRow": 1234049,
+      "tweetId": "1992294563",
+      "score": 0.41376543269959054,
+      "badge": false
+    },
+    {
+      "sourceRow": 461830,
+      "tweetId": "2174548078",
+      "score": 0.3140152451094049,
+      "badge": false
+    },
+    {
+      "sourceRow": 15081,
+      "tweetId": "1553982837",
+      "score": 0.3968509771847196,
+      "badge": false
+    },
+    {
+      "sourceRow": 148884,
+      "tweetId": "1883263301",
+      "score": 0.5096349416681027,
+      "badge": false
+    },
+    {
+      "sourceRow": 1484451,
+      "tweetId": "2067665503",
+      "score": 0.32004519858146024,
+      "badge": false
+    },
+    {
+      "sourceRow": 1323519,
+      "tweetId": "2014909374",
+      "score": 0.20243153715426548,
+      "badge": false
+    },
+    {
+      "sourceRow": 123468,
+      "tweetId": "1833915956",
+      "score": 0.34115736862404206,
+      "badge": false
+    },
+    {
+      "sourceRow": 480126,
+      "tweetId": "2179129950",
+      "score": 0.3578817172047981,
+      "badge": false
+    },
+    {
+      "sourceRow": 141349,
+      "tweetId": "1881244122",
+      "score": 0.1545061691952372,
+      "badge": false
+    },
+    {
+      "sourceRow": 65878,
+      "tweetId": "1691222111",
+      "score": 0.24666374044017272,
+      "badge": false
+    },
+    {
+      "sourceRow": 692959,
+      "tweetId": "2252614143",
+      "score": 0.23987545377071062,
+      "badge": false
+    },
+    {
+      "sourceRow": 148599,
+      "tweetId": "1883179757",
+      "score": 0.17067903157100256,
+      "badge": false
+    },
+    {
+      "sourceRow": 1078264,
+      "tweetId": "1967830878",
+      "score": 0.29426060625541567,
+      "badge": false
+    },
+    {
+      "sourceRow": 499132,
+      "tweetId": "2186427330",
+      "score": 0.26847450672966816,
+      "badge": false
+    },
+    {
+      "sourceRow": 584010,
+      "tweetId": "2215129392",
+      "score": 0.2604156663782559,
+      "badge": false
+    },
+    {
+      "sourceRow": 1402949,
+      "tweetId": "2054796275",
+      "score": 0.44085178593687663,
+      "badge": false
+    },
+    {
+      "sourceRow": 1017988,
+      "tweetId": "1881944730",
+      "score": 0.19961444860247385,
+      "badge": false
+    },
+    {
+      "sourceRow": 449288,
+      "tweetId": "2069210431",
+      "score": 0.07667180703715352,
+      "badge": false
+    },
+    {
+      "sourceRow": 1130856,
+      "tweetId": "1975769580",
+      "score": 0.18319069819443748,
+      "badge": false
+    },
+    {
+      "sourceRow": 277479,
+      "tweetId": "1991285785",
+      "score": 0.23983654672075616,
+      "badge": false
+    },
+    {
+      "sourceRow": 1516981,
+      "tweetId": "2175781967",
+      "score": 0.21092641222042954,
+      "badge": false
+    },
+    {
+      "sourceRow": 1197565,
+      "tweetId": "1984987378",
+      "score": 0.303246196039304,
+      "badge": false
+    },
+    {
+      "sourceRow": 1208404,
+      "tweetId": "1988816427",
+      "score": 0.5000070591431801,
+      "badge": false
+    },
+    {
+      "sourceRow": 991263,
+      "tweetId": "1835094261",
+      "score": 0.2583619290585332,
+      "badge": false
+    },
+    {
+      "sourceRow": 509603,
+      "tweetId": "2189448468",
+      "score": 0.26127740169190894,
+      "badge": false
+    },
+    {
+      "sourceRow": 991897,
+      "tweetId": "1835180542",
+      "score": 0.2583523921181259,
+      "badge": false
+    },
+    {
+      "sourceRow": 853667,
+      "tweetId": "1573233884",
+      "score": 0.4679495199104751,
+      "badge": false
+    },
+    {
+      "sourceRow": 399319,
+      "tweetId": "2057119004",
+      "score": 0.4203669309769458,
+      "badge": false
+    },
+    {
+      "sourceRow": 197816,
+      "tweetId": "1971083559",
+      "score": 0.29946415768134405,
+      "badge": false
+    },
+    {
+      "sourceRow": 203279,
+      "tweetId": "1972322181",
+      "score": 0.18243290064515483,
+      "badge": false
+    },
+    {
+      "sourceRow": 1381987,
+      "tweetId": "2052418392",
+      "score": 0.18922009795880632,
+      "badge": false
+    },
+    {
+      "sourceRow": 903980,
+      "tweetId": "1694727979",
+      "score": 0.2804041501261201,
+      "badge": false
+    },
+    {
+      "sourceRow": 743016,
+      "tweetId": "2266714143",
+      "score": 0.29354431241556606,
+      "badge": false
+    },
+    {
+      "sourceRow": 888309,
+      "tweetId": "1687248009",
+      "score": 0.2920597031751283,
+      "badge": false
+    },
+    {
+      "sourceRow": 862144,
+      "tweetId": "1676827307",
+      "score": 0.3620656940601934,
+      "badge": false
+    },
+    {
+      "sourceRow": 979422,
+      "tweetId": "1833928628",
+      "score": 0.3498567189213649,
+      "badge": false
+    },
+    {
+      "sourceRow": 1528983,
+      "tweetId": "2177484211",
+      "score": 0.314708350267048,
+      "badge": false
+    },
+    {
+      "sourceRow": 113606,
+      "tweetId": "1825883881",
+      "score": 0.5865693598669733,
+      "badge": false
+    },
+    {
+      "sourceRow": 1412148,
+      "tweetId": "2056608895",
+      "score": 0.2603509267394416,
+      "badge": false
+    },
+    {
+      "sourceRow": 1370396,
+      "tweetId": "2051012860",
+      "score": 0.25205011678612227,
+      "badge": false
+    },
+    {
+      "sourceRow": 1355138,
+      "tweetId": "2047411136",
+      "score": 0.22229355921723673,
+      "badge": false
+    },
+    {
+      "sourceRow": 206398,
+      "tweetId": "1973116855",
+      "score": 0.19706641957658813,
+      "badge": false
+    },
+    {
+      "sourceRow": 127114,
+      "tweetId": "1834658970",
+      "score": 0.2171125973547369,
+      "badge": false
+    },
+    {
+      "sourceRow": 844359,
+      "tweetId": "1564039959",
+      "score": 0.21119571558044056,
+      "badge": false
+    },
+    {
+      "sourceRow": 1527175,
+      "tweetId": "2177148756",
+      "score": 0.22333570067228475,
+      "badge": false
+    },
+    {
+      "sourceRow": 711570,
+      "tweetId": "2258266687",
+      "score": 0.5961229345128711,
+      "badge": false
+    },
+    {
+      "sourceRow": 229154,
+      "tweetId": "1978419581",
+      "score": 0.6007033224878136,
+      "badge": false
+    },
+    {
+      "sourceRow": 521471,
+      "tweetId": "2192423682",
+      "score": 0.3683454092451959,
+      "badge": false
+    },
+    {
+      "sourceRow": 401794,
+      "tweetId": "2057765533",
+      "score": 0.2697906108114333,
+      "badge": false
+    },
+    {
+      "sourceRow": 398897,
+      "tweetId": "2057008456",
+      "score": 0.1596378066595296,
+      "badge": false
+    },
+    {
+      "sourceRow": 1124673,
+      "tweetId": "1974709263",
+      "score": 0.18976535502256844,
+      "badge": false
+    },
+    {
+      "sourceRow": 940811,
+      "tweetId": "1794043075",
+      "score": 0.4407022518078579,
+      "badge": false
+    },
+    {
+      "sourceRow": 293984,
+      "tweetId": "1996472890",
+      "score": 0.3611406217126314,
+      "badge": false
+    },
+    {
+      "sourceRow": 884750,
+      "tweetId": "1686355587",
+      "score": 0.5706776376332118,
+      "badge": false
+    },
+    {
+      "sourceRow": 384803,
+      "tweetId": "2053478651",
+      "score": 0.4705628457329963,
+      "badge": false
+    },
+    {
+      "sourceRow": 584152,
+      "tweetId": "2215176470",
+      "score": 0.2408741703097868,
+      "badge": false
+    },
+    {
+      "sourceRow": 970202,
+      "tweetId": "1828014376",
+      "score": 0.18901617531294856,
+      "badge": false
+    },
+    {
+      "sourceRow": 523883,
+      "tweetId": "2193290671",
+      "score": 0.2082448010447293,
+      "badge": false
+    },
+    {
+      "sourceRow": 158094,
+      "tweetId": "1956528809",
+      "score": 0.30133276106044515,
+      "badge": false
+    },
+    {
+      "sourceRow": 929313,
+      "tweetId": "1759932824",
+      "score": 0.10957058106461694,
+      "badge": false
+    },
+    {
+      "sourceRow": 1154116,
+      "tweetId": "1978888849",
+      "score": 0.5233660334649739,
+      "badge": false
+    },
+    {
+      "sourceRow": 205330,
+      "tweetId": "1972844786",
+      "score": 0.38523195637327284,
+      "badge": false
+    },
+    {
+      "sourceRow": 106092,
+      "tweetId": "1823385352",
+      "score": 0.2929010018096726,
+      "badge": false
+    },
+    {
+      "sourceRow": 1367647,
+      "tweetId": "2050453805",
+      "score": 0.37924212450957323,
+      "badge": false
+    },
+    {
+      "sourceRow": 1133696,
+      "tweetId": "1976214503",
+      "score": 0.48135949340466144,
+      "badge": false
+    },
+    {
+      "sourceRow": 30950,
+      "tweetId": "1563899575",
+      "score": 0.14827031803477578,
+      "badge": false
+    },
+    {
+      "sourceRow": 195587,
+      "tweetId": "1970528479",
+      "score": 0.4904746963538019,
+      "badge": false
+    },
+    {
+      "sourceRow": 1580342,
+      "tweetId": "2190056846",
+      "score": 0.4948509811070757,
+      "badge": false
+    },
+    {
+      "sourceRow": 495724,
+      "tweetId": "2185331757",
+      "score": 0.3341080165124898,
+      "badge": false
+    },
+    {
+      "sourceRow": 348780,
+      "tweetId": "2016900263",
+      "score": 0.23828331594434493,
+      "badge": false
+    },
+    {
+      "sourceRow": 852313,
+      "tweetId": "1572937402",
+      "score": 0.6292446356380228,
+      "badge": false
+    },
+    {
+      "sourceRow": 1018464,
+      "tweetId": "1882026947",
+      "score": 0.2927728208161524,
+      "badge": false
+    },
+    {
+      "sourceRow": 1009482,
+      "tweetId": "1880904713",
+      "score": 0.29603337904694943,
+      "badge": false
+    },
+    {
+      "sourceRow": 448261,
+      "tweetId": "2068918076",
+      "score": 0.23579357411237561,
+      "badge": false
+    },
+    {
+      "sourceRow": 841043,
+      "tweetId": "1559940747",
+      "score": 0.22367527543883856,
+      "badge": false
+    },
+    {
+      "sourceRow": 122968,
+      "tweetId": "1833817680",
+      "score": 0.6911145477500927,
+      "badge": false
+    },
+    {
+      "sourceRow": 345270,
+      "tweetId": "2015864063",
+      "score": 0.24478176052975043,
+      "badge": false
+    },
+    {
+      "sourceRow": 794765,
+      "tweetId": "2327105403",
+      "score": 0.42655000925153197,
+      "badge": false
+    },
+    {
+      "sourceRow": 4521,
+      "tweetId": "1468842901",
+      "score": 0.17398394146526233,
+      "badge": false
+    },
+    {
+      "sourceRow": 818774,
+      "tweetId": "1553178903",
+      "score": 0.15342800123391903,
+      "badge": false
+    },
+    {
+      "sourceRow": 556172,
+      "tweetId": "2204224888",
+      "score": 0.30658990952093973,
+      "badge": false
+    },
+    {
+      "sourceRow": 954222,
+      "tweetId": "1824804226",
+      "score": 0.34469440421724334,
+      "badge": false
+    },
+    {
+      "sourceRow": 598211,
+      "tweetId": "2219461819",
+      "score": 0.6046784837693142,
+      "badge": false
+    },
+    {
+      "sourceRow": 887111,
+      "tweetId": "1686903355",
+      "score": 0.18519034459420858,
+      "badge": false
+    },
+    {
+      "sourceRow": 1460859,
+      "tweetId": "2063881351",
+      "score": 0.2688255893140581,
+      "badge": false
+    },
+    {
+      "sourceRow": 1531981,
+      "tweetId": "2178147513",
+      "score": 0.5652617301175411,
+      "badge": false
+    },
+    {
+      "sourceRow": 1165531,
+      "tweetId": "1979854671",
+      "score": 0.2294244943935406,
+      "badge": false
+    },
+    {
+      "sourceRow": 1388045,
+      "tweetId": "2052990637",
+      "score": 0.47079919954498134,
+      "badge": false
+    },
+    {
+      "sourceRow": 1506612,
+      "tweetId": "2174360506",
+      "score": 0.6204400349101913,
+      "badge": false
+    },
+    {
+      "sourceRow": 1020624,
+      "tweetId": "1882406583",
+      "score": 0.1692892379314613,
+      "badge": false
+    },
+    {
+      "sourceRow": 324633,
+      "tweetId": "2006529962",
+      "score": 0.3319612500231615,
+      "badge": false
+    },
+    {
+      "sourceRow": 398245,
+      "tweetId": "2056836381",
+      "score": 0.2555674996792471,
+      "badge": false
+    },
+    {
+      "sourceRow": 622242,
+      "tweetId": "2229120869",
+      "score": 0.2043541468738801,
+      "badge": false
+    },
+    {
+      "sourceRow": 456552,
+      "tweetId": "2071314558",
+      "score": 0.33313825359264204,
+      "badge": false
+    },
+    {
+      "sourceRow": 122649,
+      "tweetId": "1833749707",
+      "score": 0.5011806485245793,
+      "badge": false
+    },
+    {
+      "sourceRow": 1214630,
+      "tweetId": "1989463901",
+      "score": 0.14251129571980578,
+      "badge": false
+    },
+    {
+      "sourceRow": 1542953,
+      "tweetId": "2181199309",
+      "score": 0.3061256504896753,
+      "badge": false
+    },
+    {
+      "sourceRow": 1137066,
+      "tweetId": "1976689248",
+      "score": 0.16521209095217107,
+      "badge": false
+    },
+    {
+      "sourceRow": 127838,
+      "tweetId": "1834798273",
+      "score": 0.28078093633964885,
+      "badge": false
+    },
+    {
+      "sourceRow": 1568619,
+      "tweetId": "2188246977",
+      "score": 0.3338956407611522,
+      "badge": false
+    },
+    {
+      "sourceRow": 657677,
+      "tweetId": "2241118920",
+      "score": 0.5019594833077665,
+      "badge": false
+    },
+    {
+      "sourceRow": 119885,
+      "tweetId": "1832138297",
+      "score": 0.28398186459836067,
+      "badge": false
+    },
+    {
+      "sourceRow": 105157,
+      "tweetId": "1822895704",
+      "score": 0.16648105601617316,
+      "badge": false
+    },
+    {
+      "sourceRow": 1225110,
+      "tweetId": "1990642466",
+      "score": 0.33179693575653907,
+      "badge": false
+    },
+    {
+      "sourceRow": 999898,
+      "tweetId": "1879932600",
+      "score": 0.3223740591692471,
+      "badge": false
+    },
+    {
+      "sourceRow": 1054554,
+      "tweetId": "1962019926",
+      "score": 0.36449393309639866,
+      "badge": false
+    },
+    {
+      "sourceRow": 1113853,
+      "tweetId": "1972668160",
+      "score": 0.35838520268515345,
+      "badge": false
+    },
+    {
+      "sourceRow": 119286,
+      "tweetId": "1828012254",
+      "score": 0.04525563810993296,
+      "badge": false
+    },
+    {
+      "sourceRow": 1064994,
+      "tweetId": "1964835492",
+      "score": 0.37978868912936214,
+      "badge": false
+    },
+    {
+      "sourceRow": 168006,
+      "tweetId": "1961974489",
+      "score": 0.4420717634266844,
+      "badge": false
+    },
+    {
+      "sourceRow": 389704,
+      "tweetId": "2054510711",
+      "score": 0.2961352074779718,
+      "badge": false
+    },
+    {
+      "sourceRow": 143700,
+      "tweetId": "1881787495",
+      "score": 0.5340948860233685,
+      "badge": false
+    },
+    {
+      "sourceRow": 1247880,
+      "tweetId": "1995637513",
+      "score": 0.47076586486806704,
+      "badge": false
+    },
+    {
+      "sourceRow": 142525,
+      "tweetId": "1881502967",
+      "score": 0.37765122114939503,
+      "badge": false
+    },
+    {
+      "sourceRow": 1416024,
+      "tweetId": "2057334333",
+      "score": 0.3284781210305628,
+      "badge": false
+    },
+    {
+      "sourceRow": 493259,
+      "tweetId": "2184547924",
+      "score": 0.2165256029497195,
+      "badge": false
+    },
+    {
+      "sourceRow": 846779,
+      "tweetId": "1564453577",
+      "score": 0.3208286168502219,
+      "badge": false
+    },
+    {
+      "sourceRow": 251421,
+      "tweetId": "1983464248",
+      "score": 0.13772417797779407,
+      "badge": false
+    },
+    {
+      "sourceRow": 1194696,
+      "tweetId": "1984498673",
+      "score": 0.2774764918312814,
+      "badge": false
+    },
+    {
+      "sourceRow": 516352,
+      "tweetId": "2191041716",
+      "score": 0.13706042126781343,
+      "badge": false
+    },
+    {
+      "sourceRow": 1214082,
+      "tweetId": "1989411417",
+      "score": 0.3047857986741515,
+      "badge": false
+    },
+    {
+      "sourceRow": 1246798,
+      "tweetId": "1995404727",
+      "score": 0.39671860322356556,
+      "badge": false
+    },
+    {
+      "sourceRow": 83345,
+      "tweetId": "1753320740",
+      "score": 0.6090621668240775,
+      "badge": false
+    },
+    {
+      "sourceRow": 1298938,
+      "tweetId": "2005513191",
+      "score": 0.30366367838864783,
+      "badge": false
+    },
+    {
+      "sourceRow": 171932,
+      "tweetId": "1963395027",
+      "score": 0.3629882371107315,
+      "badge": false
+    },
+    {
+      "sourceRow": 879179,
+      "tweetId": "1685389113",
+      "score": 0.25293681300484205,
+      "badge": false
+    },
+    {
+      "sourceRow": 1378612,
+      "tweetId": "2052029056",
+      "score": 0.23255339537458933,
+      "badge": false
+    },
+    {
+      "sourceRow": 1224050,
+      "tweetId": "1990497640",
+      "score": 0.251033930592095,
+      "badge": false
+    },
+    {
+      "sourceRow": 1185367,
+      "tweetId": "1982768839",
+      "score": 0.3284457003563282,
+      "badge": false
+    },
+    {
+      "sourceRow": 1096355,
+      "tweetId": "1970308071",
+      "score": 0.4970628901660242,
+      "badge": false
+    },
+    {
+      "sourceRow": 663476,
+      "tweetId": "2244135922",
+      "score": 0.26639155631897615,
+      "badge": false
+    },
+    {
+      "sourceRow": 546866,
+      "tweetId": "2201896630",
+      "score": 0.2975669089307203,
+      "badge": false
+    },
+    {
+      "sourceRow": 428363,
+      "tweetId": "2063913609",
+      "score": 0.32448889403741404,
+      "badge": false
+    },
+    {
+      "sourceRow": 1404518,
+      "tweetId": "2055042898",
+      "score": 0.22939269015529581,
+      "badge": false
+    },
+    {
+      "sourceRow": 1501964,
+      "tweetId": "2071569065",
+      "score": 0.23368228644891112,
+      "badge": false
+    },
+    {
+      "sourceRow": 658892,
+      "tweetId": "2241798491",
+      "score": 0.3725870474008309,
+      "badge": false
+    },
+    {
+      "sourceRow": 500561,
+      "tweetId": "2186892295",
+      "score": 0.3698074063202271,
+      "badge": false
+    },
+    {
+      "sourceRow": 557035,
+      "tweetId": "2204423103",
+      "score": 0.5558035123008327,
+      "badge": false
+    },
+    {
+      "sourceRow": 830024,
+      "tweetId": "1557255345",
+      "score": 0.37229613748674634,
+      "badge": false
+    },
+    {
+      "sourceRow": 274472,
+      "tweetId": "1990609204",
+      "score": 0.2528441807037718,
+      "badge": false
+    },
+    {
+      "sourceRow": 1408637,
+      "tweetId": "2055727995",
+      "score": 0.21979732476402797,
+      "badge": false
+    },
+    {
+      "sourceRow": 1353714,
+      "tweetId": "2046820969",
+      "score": 0.4745385147592018,
+      "badge": false
+    },
+    {
+      "sourceRow": 629140,
+      "tweetId": "2231543455",
+      "score": 0.44263231814916637,
+      "badge": false
+    },
+    {
+      "sourceRow": 958870,
+      "tweetId": "1825855541",
+      "score": 0.41231226422537764,
+      "badge": false
+    },
+    {
+      "sourceRow": 663072,
+      "tweetId": "2243982225",
+      "score": 0.23431076908728793,
+      "badge": false
+    },
+    {
+      "sourceRow": 1576775,
+      "tweetId": "2189589264",
+      "score": 0.1744509316115504,
+      "badge": false
+    },
+    {
+      "sourceRow": 152134,
+      "tweetId": "1932671300",
+      "score": 0.23823369060095084,
+      "badge": false
+    },
+    {
+      "sourceRow": 19536,
+      "tweetId": "1556874011",
+      "score": 0.17653520212422794,
+      "badge": false
+    },
+    {
+      "sourceRow": 961095,
+      "tweetId": "1826984470",
+      "score": 0.23606223283194253,
+      "badge": false
+    },
+    {
+      "sourceRow": 1180684,
+      "tweetId": "1981953433",
+      "score": 0.38308657987938066,
+      "badge": false
+    },
+    {
+      "sourceRow": 209676,
+      "tweetId": "1974039783",
+      "score": 0.32253250799306843,
+      "badge": false
+    },
+    {
+      "sourceRow": 153639,
+      "tweetId": "1933003533",
+      "score": 0.264876856997356,
+      "badge": false
+    },
+    {
+      "sourceRow": 1127502,
+      "tweetId": "1975201249",
+      "score": 0.21310393953039194,
+      "badge": false
+    },
+    {
+      "sourceRow": 447017,
+      "tweetId": "2068585461",
+      "score": 0.23572817540464402,
+      "badge": false
+    },
+    {
+      "sourceRow": 1060918,
+      "tweetId": "1963594085",
+      "score": 0.24274216341957697,
+      "badge": false
+    },
+    {
+      "sourceRow": 556166,
+      "tweetId": "2204223715",
+      "score": 0.2757342164518508,
+      "badge": false
+    },
+    {
+      "sourceRow": 277782,
+      "tweetId": "1991362851",
+      "score": 0.39731314688551694,
+      "badge": false
+    },
+    {
+      "sourceRow": 731925,
+      "tweetId": "2263948161",
+      "score": 0.1498061330579684,
+      "badge": false
+    },
+    {
+      "sourceRow": 144266,
+      "tweetId": "1881928437",
+      "score": 0.28057539523279607,
+      "badge": false
+    },
+    {
+      "sourceRow": 512302,
+      "tweetId": "2190104482",
+      "score": 0.37870332180885385,
+      "badge": false
+    },
+    {
+      "sourceRow": 774955,
+      "tweetId": "2321688196",
+      "score": 0.32406430372862965,
+      "badge": false
+    },
+    {
+      "sourceRow": 597662,
+      "tweetId": "2219326053",
+      "score": 0.43040410796573625,
+      "badge": false
+    },
+    {
+      "sourceRow": 330820,
+      "tweetId": "2012459553",
+      "score": 0.2772524845684143,
+      "badge": false
+    },
+    {
+      "sourceRow": 918940,
+      "tweetId": "1753742812",
+      "score": 0.48275399542827874,
+      "badge": false
+    },
+    {
+      "sourceRow": 1139211,
+      "tweetId": "1976912957",
+      "score": 0.3708242520508726,
+      "badge": false
+    },
+    {
+      "sourceRow": 1475431,
+      "tweetId": "2065905880",
+      "score": 0.7135274532431144,
+      "badge": false
+    },
+    {
+      "sourceRow": 634425,
+      "tweetId": "2233298073",
+      "score": 0.5071651188028516,
+      "badge": false
+    },
+    {
+      "sourceRow": 1282782,
+      "tweetId": "2001874341",
+      "score": 0.251228879550505,
+      "badge": false
+    },
+    {
+      "sourceRow": 1371488,
+      "tweetId": "2051183433",
+      "score": 0.3567132391338569,
+      "badge": false
+    },
+    {
+      "sourceRow": 1109270,
+      "tweetId": "1971860978",
+      "score": 0.28388484242899537,
+      "badge": false
+    },
+    {
+      "sourceRow": 16407,
+      "tweetId": "1555903278",
+      "score": 0.3954748227568443,
+      "badge": false
+    },
+    {
+      "sourceRow": 1400611,
+      "tweetId": "2054423276",
+      "score": 0.25831078918486716,
+      "badge": false
+    },
+    {
+      "sourceRow": 1163086,
+      "tweetId": "1979641733",
+      "score": 0.40176128619305157,
+      "badge": false
+    },
+    {
+      "sourceRow": 627843,
+      "tweetId": "2231063013",
+      "score": 0.18897578146957944,
+      "badge": false
+    },
+    {
+      "sourceRow": 1391227,
+      "tweetId": "2053298558",
+      "score": 0.2989110904910491,
+      "badge": false
+    },
+    {
+      "sourceRow": 217237,
+      "tweetId": "1975890431",
+      "score": 0.2897177906520675,
+      "badge": false
+    },
+    {
+      "sourceRow": 281629,
+      "tweetId": "1992387757",
+      "score": 0.1310719629200461,
+      "badge": false
+    },
+    {
+      "sourceRow": 554626,
+      "tweetId": "2203886699",
+      "score": 0.3926634212714152,
+      "badge": false
+    },
+    {
+      "sourceRow": 242072,
+      "tweetId": "1981228454",
+      "score": 0.29782694318424324,
+      "badge": false
+    },
+    {
+      "sourceRow": 224471,
+      "tweetId": "1977423522",
+      "score": 0.7019177650234696,
+      "badge": false
+    },
+    {
+      "sourceRow": 1556961,
+      "tweetId": "2185488717",
+      "score": 0.5382918224687846,
+      "badge": false
+    },
+    {
+      "sourceRow": 1160195,
+      "tweetId": "1979406234",
+      "score": 0.22641358156432048,
+      "badge": false
+    },
+    {
+      "sourceRow": 325998,
+      "tweetId": "2007792964",
+      "score": 0.32182946535005263,
+      "badge": false
+    },
+    {
+      "sourceRow": 571156,
+      "tweetId": "2208689903",
+      "score": 0.47602451609262164,
+      "badge": false
+    },
+    {
+      "sourceRow": 590886,
+      "tweetId": "2217474827",
+      "score": 0.4299271129884806,
+      "badge": false
+    },
+    {
+      "sourceRow": 1268421,
+      "tweetId": "2000038016",
+      "score": 0.26843726697018444,
+      "badge": false
+    },
+    {
+      "sourceRow": 441723,
+      "tweetId": "2067084669",
+      "score": 0.5011413583726011,
+      "badge": false
+    },
+    {
+      "sourceRow": 1504942,
+      "tweetId": "2072264833",
+      "score": 0.31704132089813103,
+      "badge": false
+    },
+    {
+      "sourceRow": 719073,
+      "tweetId": "2260484760",
+      "score": 0.23302494142172842,
+      "badge": false
+    },
+    {
+      "sourceRow": 426975,
+      "tweetId": "2063646649",
+      "score": 0.3286147391432652,
+      "badge": false
+    },
+    {
+      "sourceRow": 1441786,
+      "tweetId": "2061877512",
+      "score": 0.3537380144445313,
+      "badge": false
+    },
+    {
+      "sourceRow": 1330094,
+      "tweetId": "2015767445",
+      "score": 0.4271859473444178,
+      "badge": false
+    },
+    {
+      "sourceRow": 553615,
+      "tweetId": "2203662374",
+      "score": 0.21073211566467107,
+      "badge": false
+    },
+    {
+      "sourceRow": 1059920,
+      "tweetId": "1963329928",
+      "score": 0.4277194639979501,
+      "badge": false
+    },
+    {
+      "sourceRow": 1024526,
+      "tweetId": "1883285301",
+      "score": 0.17439608345558844,
+      "badge": false
+    },
+    {
+      "sourceRow": 526640,
+      "tweetId": "2194338094",
+      "score": 0.2585274488333302,
+      "badge": false
+    },
+    {
+      "sourceRow": 106534,
+      "tweetId": "1823588841",
+      "score": 0.2865517563007062,
+      "badge": false
+    },
+    {
+      "sourceRow": 193564,
+      "tweetId": "1970103158",
+      "score": 0.2921504734201197,
+      "badge": false
+    },
+    {
+      "sourceRow": 1330191,
+      "tweetId": "2015783344",
+      "score": 0.49402242024828547,
+      "badge": false
+    },
+    {
+      "sourceRow": 888303,
+      "tweetId": "1687247919",
+      "score": 0.33378189302435995,
+      "badge": false
+    },
+    {
+      "sourceRow": 580241,
+      "tweetId": "2213825316",
+      "score": 0.17703968857044164,
+      "badge": false
+    },
+    {
+      "sourceRow": 92457,
+      "tweetId": "1760042379",
+      "score": 0.187894051552711,
+      "badge": false
+    },
+    {
+      "sourceRow": 7436,
+      "tweetId": "1469813283",
+      "score": 0.42917153934142754,
+      "badge": false
+    },
+    {
+      "sourceRow": 699519,
+      "tweetId": "2254472263",
+      "score": 0.2835952991806169,
+      "badge": false
+    },
+    {
+      "sourceRow": 274349,
+      "tweetId": "1990583550",
+      "score": 0.20717979886460333,
+      "badge": false
+    },
+    {
+      "sourceRow": 1336124,
+      "tweetId": "2017153672",
+      "score": 0.2394388245906352,
+      "badge": false
+    },
+    {
+      "sourceRow": 549361,
+      "tweetId": "2202627350",
+      "score": 0.4445882416192026,
+      "badge": false
+    },
+    {
+      "sourceRow": 338862,
+      "tweetId": "2014523258",
+      "score": 0.3443954041489935,
+      "badge": false
+    },
+    {
+      "sourceRow": 1554474,
+      "tweetId": "2184899596",
+      "score": 0.18956189550811295,
+      "badge": false
+    },
+    {
+      "sourceRow": 926597,
+      "tweetId": "1755707878",
+      "score": 0.22414497659019816,
+      "badge": false
+    },
+    {
+      "sourceRow": 1156958,
+      "tweetId": "1979140119",
+      "score": 0.23744994478083764,
+      "badge": false
+    },
+    {
+      "sourceRow": 1479892,
+      "tweetId": "2066754553",
+      "score": 0.5374058631325005,
+      "badge": false
+    },
+    {
+      "sourceRow": 896925,
+      "tweetId": "1693179136",
+      "score": 0.38983981374343624,
+      "badge": false
+    },
+    {
+      "sourceRow": 1176307,
+      "tweetId": "1981235037",
+      "score": 0.5506951144464912,
+      "badge": false
+    },
+    {
+      "sourceRow": 20279,
+      "tweetId": "1557038344",
+      "score": 0.40617740954571696,
+      "badge": false
+    },
+    {
+      "sourceRow": 234617,
+      "tweetId": "1979623190",
+      "score": 0.260824214882639,
+      "badge": false
+    },
+    {
+      "sourceRow": 157798,
+      "tweetId": "1956460574",
+      "score": 0.2509693462737635,
+      "badge": false
+    },
+    {
+      "sourceRow": 1449174,
+      "tweetId": "2062814716",
+      "score": 0.24361290801172356,
+      "badge": false
+    },
+    {
+      "sourceRow": 312590,
+      "tweetId": "2001563726",
+      "score": 0.1796715702772399,
+      "badge": false
+    },
+    {
+      "sourceRow": 1144186,
+      "tweetId": "1977577309",
+      "score": 0.3075282045959544,
+      "badge": false
+    },
+    {
+      "sourceRow": 75557,
+      "tweetId": "1695220582",
+      "score": 0.4375851693659247,
+      "badge": false
+    },
+    {
+      "sourceRow": 774303,
+      "tweetId": "2321470475",
+      "score": 0.3185578315779672,
+      "badge": false
+    },
+    {
+      "sourceRow": 1221612,
+      "tweetId": "1990190930",
+      "score": 0.2964033026516325,
+      "badge": false
+    },
+    {
+      "sourceRow": 1158730,
+      "tweetId": "1979288269",
+      "score": 0.15444455630893025,
+      "badge": false
+    },
+    {
+      "sourceRow": 310576,
+      "tweetId": "2001125002",
+      "score": 0.4125433092333299,
+      "badge": false
+    },
+    {
+      "sourceRow": 901329,
+      "tweetId": "1694219630",
+      "score": 0.2446587156547679,
+      "badge": false
+    },
+    {
+      "sourceRow": 267273,
+      "tweetId": "1989160811",
+      "score": 0.0920123962276017,
+      "badge": false
+    },
+    {
+      "sourceRow": 87722,
+      "tweetId": "1754574795",
+      "score": 0.31134123526883417,
+      "badge": false
+    },
+    {
+      "sourceRow": 646465,
+      "tweetId": "2236523846",
+      "score": 0.24824802688204486,
+      "badge": false
+    },
+    {
+      "sourceRow": 764730,
+      "tweetId": "2299028199",
+      "score": 0.3477424120597904,
+      "badge": false
+    },
+    {
+      "sourceRow": 83666,
+      "tweetId": "1753409532",
+      "score": 0.21834195396102477,
+      "badge": false
+    },
+    {
+      "sourceRow": 750381,
+      "tweetId": "2285590004",
+      "score": 0.29728080849524174,
+      "badge": false
+    },
+    {
+      "sourceRow": 440563,
+      "tweetId": "2066769519",
+      "score": 0.319269556026022,
+      "badge": false
+    },
+    {
+      "sourceRow": 1430398,
+      "tweetId": "2059898777",
+      "score": 0.24329810096802493,
+      "badge": false
+    },
+    {
+      "sourceRow": 523302,
+      "tweetId": "2193076457",
+      "score": 0.27684687873403224,
+      "badge": false
+    },
+    {
+      "sourceRow": 1398661,
+      "tweetId": "2054126368",
+      "score": 0.33954332454975594,
+      "badge": false
+    },
+    {
+      "sourceRow": 215574,
+      "tweetId": "1975511819",
+      "score": 0.2375038093740137,
+      "badge": false
+    },
+    {
+      "sourceRow": 741718,
+      "tweetId": "2266343496",
+      "score": 0.37818813353378106,
+      "badge": false
+    },
+    {
+      "sourceRow": 1174161,
+      "tweetId": "1980910528",
+      "score": 0.5326508183226223,
+      "badge": false
+    },
+    {
+      "sourceRow": 852236,
+      "tweetId": "1572914065",
+      "score": 0.28757833885528916,
+      "badge": false
+    },
+    {
+      "sourceRow": 1301622,
+      "tweetId": "2007743736",
+      "score": 0.4187383055646344,
+      "badge": false
+    },
+    {
+      "sourceRow": 1571769,
+      "tweetId": "2188820548",
+      "score": 0.374482571229235,
+      "badge": false
+    },
+    {
+      "sourceRow": 324122,
+      "tweetId": "2005943170",
+      "score": 0.5958564536525135,
+      "badge": false
+    },
+    {
+      "sourceRow": 496475,
+      "tweetId": "2185580473",
+      "score": 0.37173994945551975,
+      "badge": false
+    },
+    {
+      "sourceRow": 340791,
+      "tweetId": "2014913867",
+      "score": 0.48254163003597156,
+      "badge": false
+    },
+    {
+      "sourceRow": 371306,
+      "tweetId": "2050390920",
+      "score": 0.1320847108009205,
+      "badge": false
+    },
+    {
+      "sourceRow": 864645,
+      "tweetId": "1677327991",
+      "score": 0.23299120711846172,
+      "badge": false
+    },
+    {
+      "sourceRow": 51981,
+      "tweetId": "1679237410",
+      "score": 0.25581883791251975,
+      "badge": false
+    },
+    {
+      "sourceRow": 376147,
+      "tweetId": "2051610546",
+      "score": 0.38248193870834385,
+      "badge": false
+    },
+    {
+      "sourceRow": 1544688,
+      "tweetId": "2181848228",
+      "score": 0.4687933876331571,
+      "badge": false
+    },
+    {
+      "sourceRow": 696644,
+      "tweetId": "2253588713",
+      "score": 0.49863888239951076,
+      "badge": false
+    },
+    {
+      "sourceRow": 863426,
+      "tweetId": "1677095505",
+      "score": 0.14600878922677257,
+      "badge": false
+    },
+    {
+      "sourceRow": 1404898,
+      "tweetId": "2055105611",
+      "score": 0.27013069785632493,
+      "badge": false
+    },
+    {
+      "sourceRow": 1541528,
+      "tweetId": "2180821421",
+      "score": 0.39784332572988224,
+      "badge": false
+    },
+    {
+      "sourceRow": 520445,
+      "tweetId": "2192114798",
+      "score": 0.3762265774380517,
+      "badge": false
+    },
+    {
+      "sourceRow": 559533,
+      "tweetId": "2204999471",
+      "score": 0.3353428798245033,
+      "badge": false
+    },
+    {
+      "sourceRow": 333863,
+      "tweetId": "2013439814",
+      "score": 0.2572245168768389,
+      "badge": false
+    },
+    {
+      "sourceRow": 1470687,
+      "tweetId": "2065088610",
+      "score": 0.5919127501802643,
+      "badge": false
+    },
+    {
+      "sourceRow": 226693,
+      "tweetId": "1977904322",
+      "score": 0.22367728526321715,
+      "badge": false
+    },
+    {
+      "sourceRow": 802249,
+      "tweetId": "1468207731",
+      "score": 0.3997772830974623,
+      "badge": false
+    },
+    {
+      "sourceRow": 81212,
+      "tweetId": "1752634068",
+      "score": 0.6330275636527013,
+      "badge": false
+    },
+    {
+      "sourceRow": 987109,
+      "tweetId": "1834632888",
+      "score": 0.32225888144077824,
+      "badge": false
+    },
+    {
+      "sourceRow": 466478,
+      "tweetId": "2175571953",
+      "score": 0.35569526701362797,
+      "badge": false
+    },
+    {
+      "sourceRow": 418535,
+      "tweetId": "2061791533",
+      "score": 0.09823774793415098,
+      "badge": false
+    },
+    {
+      "sourceRow": 965326,
+      "tweetId": "1827600293",
+      "score": 0.3688679816439851,
+      "badge": false
+    },
+    {
+      "sourceRow": 733287,
+      "tweetId": "2264280016",
+      "score": 0.16915612046113493,
+      "badge": false
+    },
+    {
+      "sourceRow": 640032,
+      "tweetId": "2234872182",
+      "score": 0.10734926276995216,
+      "badge": false
+    },
+    {
+      "sourceRow": 477303,
+      "tweetId": "2178146718",
+      "score": 0.3950776360993535,
+      "badge": false
+    },
+    {
+      "sourceRow": 467505,
+      "tweetId": "2175791849",
+      "score": 0.24533502734916077,
+      "badge": false
+    },
+    {
+      "sourceRow": 49628,
+      "tweetId": "1678209637",
+      "score": 0.15587047989327873,
+      "badge": false
+    },
+    {
+      "sourceRow": 1384190,
+      "tweetId": "2052633755",
+      "score": 0.19434086678952858,
+      "badge": false
+    },
+    {
+      "sourceRow": 405023,
+      "tweetId": "2058566763",
+      "score": 0.4314270050316866,
+      "badge": false
+    },
+    {
+      "sourceRow": 835644,
+      "tweetId": "1558263185",
+      "score": 0.3305706420703667,
+      "badge": false
+    },
+    {
+      "sourceRow": 688416,
+      "tweetId": "2251519474",
+      "score": 0.3777939259601143,
+      "badge": false
+    },
+    {
+      "sourceRow": 584273,
+      "tweetId": "2215222137",
+      "score": 0.603293865303689,
+      "badge": false
+    },
+    {
+      "sourceRow": 145586,
+      "tweetId": "1882254743",
+      "score": 0.15749359611886773,
+      "badge": false
+    },
+    {
+      "sourceRow": 585368,
+      "tweetId": "2215595665",
+      "score": 0.11066971409913941,
+      "badge": false
+    },
+    {
+      "sourceRow": 736407,
+      "tweetId": "2265005187",
+      "score": 0.37349322386946004,
+      "badge": false
+    },
+    {
+      "sourceRow": 1345285,
+      "tweetId": "2043977258",
+      "score": 0.21883561902109702,
+      "badge": false
+    },
+    {
+      "sourceRow": 1068302,
+      "tweetId": "1965695126",
+      "score": 0.5584149997769506,
+      "badge": false
+    },
+    {
+      "sourceRow": 838187,
+      "tweetId": "1559006264",
+      "score": 0.07960464468001135,
+      "badge": false
+    },
+    {
+      "sourceRow": 1425053,
+      "tweetId": "2058980077",
+      "score": 0.349141846886918,
+      "badge": false
+    },
+    {
+      "sourceRow": 1124526,
+      "tweetId": "1974677788",
+      "score": 0.2635257793753645,
+      "badge": false
+    },
+    {
+      "sourceRow": 694472,
+      "tweetId": "2252999586",
+      "score": 0.3298752658166806,
+      "badge": false
+    },
+    {
+      "sourceRow": 57883,
+      "tweetId": "1685766873",
+      "score": 0.23278685429691132,
+      "badge": false
+    },
+    {
+      "sourceRow": 241890,
+      "tweetId": "1981187361",
+      "score": 0.28795742807295993,
+      "badge": false
+    },
+    {
+      "sourceRow": 547808,
+      "tweetId": "2202181466",
+      "score": 0.3113243450943924,
+      "badge": false
+    },
+    {
+      "sourceRow": 374484,
+      "tweetId": "2051248861",
+      "score": 0.13606044494970804,
+      "badge": false
+    },
+    {
+      "sourceRow": 1217585,
+      "tweetId": "1989749969",
+      "score": 0.3872906092452725,
+      "badge": false
+    },
+    {
+      "sourceRow": 556724,
+      "tweetId": "2204350949",
+      "score": 0.17745358413353723,
+      "badge": false
+    },
+    {
+      "sourceRow": 80232,
+      "tweetId": "1752222748",
+      "score": 0.3144335667772553,
+      "badge": false
+    },
+    {
+      "sourceRow": 227337,
+      "tweetId": "1978037275",
+      "score": 0.14526852183671063,
+      "badge": false
+    },
+    {
+      "sourceRow": 1251101,
+      "tweetId": "1996439155",
+      "score": 0.2526238763211715,
+      "badge": false
+    },
+    {
+      "sourceRow": 911347,
+      "tweetId": "1751919737",
+      "score": 0.27495115844122897,
+      "badge": false
+    },
+    {
+      "sourceRow": 724959,
+      "tweetId": "2262204740",
+      "score": 0.23948566453261078,
+      "badge": false
+    },
+    {
+      "sourceRow": 1527870,
+      "tweetId": "2177265141",
+      "score": 0.7483493660717159,
+      "badge": true
+    },
+    {
+      "sourceRow": 657830,
+      "tweetId": "2241218768",
+      "score": 0.27998739900125985,
+      "badge": false
+    },
+    {
+      "sourceRow": 915185,
+      "tweetId": "1753050392",
+      "score": 0.14189806065666716,
+      "badge": false
+    },
+    {
+      "sourceRow": 1271313,
+      "tweetId": "2000533497",
+      "score": 0.13039804514870687,
+      "badge": false
+    },
+    {
+      "sourceRow": 1072532,
+      "tweetId": "1966595354",
+      "score": 0.3622518332422844,
+      "badge": false
+    },
+    {
+      "sourceRow": 242527,
+      "tweetId": "1981327050",
+      "score": 0.531235456523817,
+      "badge": false
+    },
+    {
+      "sourceRow": 807814,
+      "tweetId": "1469069579",
+      "score": 0.3381106774346616,
+      "badge": false
+    },
+    {
+      "sourceRow": 1209193,
+      "tweetId": "1988906075",
+      "score": 0.26867923843556385,
+      "badge": false
+    },
+    {
+      "sourceRow": 398625,
+      "tweetId": "2056935737",
+      "score": 0.15295510968152096,
+      "badge": false
+    },
+    {
+      "sourceRow": 534192,
+      "tweetId": "2197443466",
+      "score": 0.36130403037437125,
+      "badge": false
+    },
+    {
+      "sourceRow": 93086,
+      "tweetId": "1760342507",
+      "score": 0.32832623811352035,
+      "badge": false
+    },
+    {
+      "sourceRow": 1486431,
+      "tweetId": "2068078005",
+      "score": 0.17678504444861828,
+      "badge": false
+    },
+    {
+      "sourceRow": 914479,
+      "tweetId": "1752873661",
+      "score": 0.279543487276514,
+      "badge": false
+    },
+    {
+      "sourceRow": 3547,
+      "tweetId": "1468622718",
+      "score": 0.31082704522631815,
+      "badge": false
+    },
+    {
+      "sourceRow": 1090352,
+      "tweetId": "1969786541",
+      "score": 0.28729062340505357,
+      "badge": false
+    },
+    {
+      "sourceRow": 1129216,
+      "tweetId": "1975502375",
+      "score": 0.3846296573068492,
+      "badge": false
+    },
+    {
+      "sourceRow": 1440444,
+      "tweetId": "2061667280",
+      "score": 0.2582838962000733,
+      "badge": false
+    },
+    {
+      "sourceRow": 1508755,
+      "tweetId": "2174706417",
+      "score": 0.20752099626711154,
+      "badge": false
+    },
+    {
+      "sourceRow": 1555983,
+      "tweetId": "2185263228",
+      "score": 0.22211186638821612,
+      "badge": false
+    },
+    {
+      "sourceRow": 1545681,
+      "tweetId": "2182197517",
+      "score": 0.5122460629132886,
+      "badge": false
+    },
+    {
+      "sourceRow": 1406410,
+      "tweetId": "2055352282",
+      "score": 0.6332988233677197,
+      "badge": false
+    },
+    {
+      "sourceRow": 413213,
+      "tweetId": "2060541249",
+      "score": 0.23791504752759796,
+      "badge": false
+    },
+    {
+      "sourceRow": 763828,
+      "tweetId": "2298568923",
+      "score": 0.42894163306338323,
+      "badge": false
+    },
+    {
+      "sourceRow": 904497,
+      "tweetId": "1694857307",
+      "score": 0.2716512708491995,
+      "badge": false
+    },
+    {
+      "sourceRow": 146746,
+      "tweetId": "1882570821",
+      "score": 0.6170235476917448,
+      "badge": false
+    },
+    {
+      "sourceRow": 1393008,
+      "tweetId": "2053470023",
+      "score": 0.30727201673734234,
+      "badge": false
+    },
+    {
+      "sourceRow": 692480,
+      "tweetId": "2252500080",
+      "score": 0.2599714494804874,
+      "badge": false
+    },
+    {
+      "sourceRow": 1306852,
+      "tweetId": "2012074179",
+      "score": 0.2872255881001226,
+      "badge": false
+    },
+    {
+      "sourceRow": 658329,
+      "tweetId": "2241466797",
+      "score": 0.30941875740412483,
+      "badge": false
+    },
+    {
+      "sourceRow": 1391225,
+      "tweetId": "2053298363",
+      "score": 0.42285472945206637,
+      "badge": false
+    },
+    {
+      "sourceRow": 261359,
+      "tweetId": "1985892608",
+      "score": 0.2864047638900808,
+      "badge": false
+    },
+    {
+      "sourceRow": 1509435,
+      "tweetId": "2174808991",
+      "score": 0.5936797507627496,
+      "badge": false
+    },
+    {
+      "sourceRow": 629822,
+      "tweetId": "2231773472",
+      "score": 0.28306270954411983,
+      "badge": false
+    },
+    {
+      "sourceRow": 1063513,
+      "tweetId": "1964480953",
+      "score": 0.10750549753693787,
+      "badge": false
+    },
+    {
+      "sourceRow": 648617,
+      "tweetId": "2237074189",
+      "score": 0.22214407505607897,
+      "badge": false
+    },
+    {
+      "sourceRow": 1398576,
+      "tweetId": "2054114158",
+      "score": 0.3221312049329802,
+      "badge": false
+    },
+    {
+      "sourceRow": 856463,
+      "tweetId": "1573752461",
+      "score": 0.21401179852601787,
+      "badge": false
+    },
+    {
+      "sourceRow": 684056,
+      "tweetId": "2250439494",
+      "score": 0.37613230321935504,
+      "badge": false
+    },
+    {
+      "sourceRow": 843895,
+      "tweetId": "1563956665",
+      "score": 0.1627846971828874,
+      "badge": false
+    },
+    {
+      "sourceRow": 1462153,
+      "tweetId": "2063999736",
+      "score": 0.2514728104941871,
+      "badge": false
+    },
+    {
+      "sourceRow": 620034,
+      "tweetId": "2228190004",
+      "score": 0.25525897466532377,
+      "badge": false
+    },
+    {
+      "sourceRow": 1162688,
+      "tweetId": "1979608341",
+      "score": 0.13688521055697958,
+      "badge": false
+    },
+    {
+      "sourceRow": 266942,
+      "tweetId": "1989090160",
+      "score": 0.6226366739039053,
+      "badge": false
+    },
+    {
+      "sourceRow": 402318,
+      "tweetId": "2057905239",
+      "score": 0.4603825736713978,
+      "badge": false
+    },
+    {
+      "sourceRow": 881740,
+      "tweetId": "1685855919",
+      "score": 0.11899062962006002,
+      "badge": false
+    },
+    {
+      "sourceRow": 1394459,
+      "tweetId": "2053620832",
+      "score": 0.3459874932946427,
+      "badge": false
+    },
+    {
+      "sourceRow": 795126,
+      "tweetId": "2327243392",
+      "score": 0.31116885452654514,
+      "badge": false
+    },
+    {
+      "sourceRow": 1420439,
+      "tweetId": "2058145737",
+      "score": 0.5043967258089347,
+      "badge": false
+    },
+    {
+      "sourceRow": 1568952,
+      "tweetId": "2188305452",
+      "score": 0.2455725776714641,
+      "badge": false
+    },
+    {
+      "sourceRow": 364962,
+      "tweetId": "2048384330",
+      "score": 0.5464702371791149,
+      "badge": false
+    },
+    {
+      "sourceRow": 1290829,
+      "tweetId": "2002802509",
+      "score": 0.21375044500703433,
+      "badge": false
+    },
+    {
+      "sourceRow": 1193501,
+      "tweetId": "1984278707",
+      "score": 0.48678608530582945,
+      "badge": false
+    },
+    {
+      "sourceRow": 631138,
+      "tweetId": "2232224918",
+      "score": 0.2593035107033836,
+      "badge": false
+    },
+    {
+      "sourceRow": 851602,
+      "tweetId": "1565880381",
+      "score": 0.3924789164829654,
+      "badge": false
+    },
+    {
+      "sourceRow": 1149108,
+      "tweetId": "1978298225",
+      "score": 0.2987519205733305,
+      "badge": false
+    },
+    {
+      "sourceRow": 852,
+      "tweetId": "1468021397",
+      "score": 0.17159774650307416,
+      "badge": false
+    },
+    {
+      "sourceRow": 637272,
+      "tweetId": "2234146606",
+      "score": 0.7107741616304479,
+      "badge": false
+    },
+    {
+      "sourceRow": 601702,
+      "tweetId": "2221208126",
+      "score": 0.19622378338182808,
+      "badge": false
+    },
+    {
+      "sourceRow": 440786,
+      "tweetId": "2066836172",
+      "score": 0.4541520969908637,
+      "badge": false
+    },
+    {
+      "sourceRow": 901541,
+      "tweetId": "1694256221",
+      "score": 0.2589739367565026,
+      "badge": false
+    },
+    {
+      "sourceRow": 1216317,
+      "tweetId": "1989629632",
+      "score": 0.5575417132879018,
+      "badge": false
+    },
+    {
+      "sourceRow": 1272262,
+      "tweetId": "2000672054",
+      "score": 0.29224244821291895,
+      "badge": false
+    },
+    {
+      "sourceRow": 1373018,
+      "tweetId": "2051293781",
+      "score": 0.41281524916339346,
+      "badge": false
+    },
+    {
+      "sourceRow": 675806,
+      "tweetId": "2248209993",
+      "score": 0.37054247438635574,
+      "badge": false
+    },
+    {
+      "sourceRow": 975151,
+      "tweetId": "1833475968",
+      "score": 0.38950311959232004,
+      "badge": false
+    },
+    {
+      "sourceRow": 926493,
+      "tweetId": "1755674649",
+      "score": 0.35919213010354006,
+      "badge": false
+    },
+    {
+      "sourceRow": 927277,
+      "tweetId": "1759125963",
+      "score": 0.4228247300130186,
+      "badge": false
+    },
+    {
+      "sourceRow": 1416894,
+      "tweetId": "2057495824",
+      "score": 0.22527936498122164,
+      "badge": false
+    },
+    {
+      "sourceRow": 448165,
+      "tweetId": "2068888654",
+      "score": 0.24068475147001533,
+      "badge": false
+    },
+    {
+      "sourceRow": 1072010,
+      "tweetId": "1966467094",
+      "score": 0.46388461206091663,
+      "badge": false
+    },
+    {
+      "sourceRow": 992344,
+      "tweetId": "1835234360",
+      "score": 0.5648910524175924,
+      "badge": false
+    },
+    {
+      "sourceRow": 1543424,
+      "tweetId": "2181373137",
+      "score": 0.14995616900903339,
+      "badge": false
+    },
+    {
+      "sourceRow": 355869,
+      "tweetId": "2044076960",
+      "score": 0.09044134822993338,
+      "badge": false
+    },
+    {
+      "sourceRow": 1381711,
+      "tweetId": "2052395252",
+      "score": 0.2973320934058914,
+      "badge": false
+    },
+    {
+      "sourceRow": 177830,
+      "tweetId": "1965814223",
+      "score": 0.2995570322179218,
+      "badge": false
+    },
+    {
+      "sourceRow": 595144,
+      "tweetId": "2218693033",
+      "score": 0.4847907718626386,
+      "badge": false
+    },
+    {
+      "sourceRow": 1080982,
+      "tweetId": "1968369135",
+      "score": 0.44918872375585334,
+      "badge": false
+    },
+    {
+      "sourceRow": 1392203,
+      "tweetId": "2053388905",
+      "score": 0.29297599809400476,
+      "badge": false
+    },
+    {
+      "sourceRow": 1327374,
+      "tweetId": "2015374859",
+      "score": 0.12957425401681816,
+      "badge": false
+    },
+    {
+      "sourceRow": 1298685,
+      "tweetId": "2005311470",
+      "score": 0.31529044835222475,
+      "badge": false
+    },
+    {
+      "sourceRow": 702941,
+      "tweetId": "2255557845",
+      "score": 0.15228789285907052,
+      "badge": false
+    },
+    {
+      "sourceRow": 195848,
+      "tweetId": "1970583296",
+      "score": 0.31493490304626864,
+      "badge": false
+    },
+    {
+      "sourceRow": 1575251,
+      "tweetId": "2189366503",
+      "score": 0.2900071169306568,
+      "badge": false
+    },
+    {
+      "sourceRow": 492556,
+      "tweetId": "2184291014",
+      "score": 0.428756895841054,
+      "badge": false
+    },
+    {
+      "sourceRow": 1410955,
+      "tweetId": "2056373004",
+      "score": 0.36152868124941145,
+      "badge": false
+    },
+    {
+      "sourceRow": 650997,
+      "tweetId": "2237743991",
+      "score": 0.7206802959773639,
+      "badge": false
+    },
+    {
+      "sourceRow": 471106,
+      "tweetId": "2176559367",
+      "score": 0.41030316581822474,
+      "badge": false
+    },
+    {
+      "sourceRow": 417606,
+      "tweetId": "2061575596",
+      "score": 0.26265164275237435,
+      "badge": false
+    },
+    {
+      "sourceRow": 309024,
+      "tweetId": "2000816753",
+      "score": 0.3945324976403473,
+      "badge": false
+    },
+    {
+      "sourceRow": 51224,
+      "tweetId": "1678848021",
+      "score": 0.23961943333368366,
+      "badge": false
+    },
+    {
+      "sourceRow": 96918,
+      "tweetId": "1792786731",
+      "score": 0.23612875204042835,
+      "badge": false
+    },
+    {
+      "sourceRow": 513473,
+      "tweetId": "2190394169",
+      "score": 0.3970464238489997,
+      "badge": false
+    },
+    {
+      "sourceRow": 996434,
+      "tweetId": "1835887274",
+      "score": 0.403122003034944,
+      "badge": false
+    },
+    {
+      "sourceRow": 1281935,
+      "tweetId": "2001789734",
+      "score": 0.32128174903069373,
+      "badge": false
+    },
+    {
+      "sourceRow": 152732,
+      "tweetId": "1932808159",
+      "score": 0.4243111159009207,
+      "badge": false
+    },
+    {
+      "sourceRow": 955077,
+      "tweetId": "1824956118",
+      "score": 0.3115132571510251,
+      "badge": false
+    },
+    {
+      "sourceRow": 869146,
+      "tweetId": "1678072011",
+      "score": 0.42351095137016553,
+      "badge": false
+    },
+    {
+      "sourceRow": 1320714,
+      "tweetId": "2014614462",
+      "score": 0.34293455108970167,
+      "badge": false
+    },
+    {
+      "sourceRow": 1207270,
+      "tweetId": "1986978787",
+      "score": 0.483374005044462,
+      "badge": false
+    },
+    {
+      "sourceRow": 407761,
+      "tweetId": "2059251698",
+      "score": 0.10816907820019943,
+      "badge": false
+    },
+    {
+      "sourceRow": 1506481,
+      "tweetId": "2169481130",
+      "score": 0.20682075602986458,
+      "badge": false
+    },
+    {
+      "sourceRow": 1460361,
+      "tweetId": "2063838087",
+      "score": 0.17750387033267104,
+      "badge": false
+    },
+    {
+      "sourceRow": 805262,
+      "tweetId": "1468639390",
+      "score": 0.15454203754287443,
+      "badge": false
+    },
+    {
+      "sourceRow": 1036785,
+      "tweetId": "1956405032",
+      "score": 0.5490805354385595,
+      "badge": false
+    },
+    {
+      "sourceRow": 838133,
+      "tweetId": "1558976859",
+      "score": 0.3965368014928818,
+      "badge": false
+    },
+    {
+      "sourceRow": 511673,
+      "tweetId": "2189955848",
+      "score": 0.24750053471853511,
+      "badge": false
+    },
+    {
+      "sourceRow": 309480,
+      "tweetId": "2000914914",
+      "score": 0.32497825561470756,
+      "badge": false
+    },
+    {
+      "sourceRow": 1375854,
+      "tweetId": "2051659341",
+      "score": 0.26377615427141105,
+      "badge": false
+    },
+    {
+      "sourceRow": 1442049,
+      "tweetId": "2061920886",
+      "score": 0.34935704247477833,
+      "badge": false
+    },
+    {
+      "sourceRow": 11629,
+      "tweetId": "1551448524",
+      "score": 0.1262155937718495,
+      "badge": false
+    },
+    {
+      "sourceRow": 1574887,
+      "tweetId": "2189308146",
+      "score": 0.2588583220312874,
+      "badge": false
+    },
+    {
+      "sourceRow": 223530,
+      "tweetId": "1977226115",
+      "score": 0.1456283725499755,
+      "badge": false
+    },
+    {
+      "sourceRow": 891597,
+      "tweetId": "1690871907",
+      "score": 0.4975036304597958,
+      "badge": false
+    },
+    {
+      "sourceRow": 458944,
+      "tweetId": "2072050238",
+      "score": 0.3648501976389256,
+      "badge": false
+    },
+    {
+      "sourceRow": 368862,
+      "tweetId": "2049674420",
+      "score": 0.852190523282789,
+      "badge": true
+    },
+    {
+      "sourceRow": 1459433,
+      "tweetId": "2063753205",
+      "score": 0.26296822593163316,
+      "badge": false
+    },
+    {
+      "sourceRow": 1086237,
+      "tweetId": "1969287092",
+      "score": 0.228377414252863,
+      "badge": false
+    },
+    {
+      "sourceRow": 974232,
+      "tweetId": "1833366375",
+      "score": 0.30419383613729417,
+      "badge": false
+    },
+    {
+      "sourceRow": 105316,
+      "tweetId": "1822972312",
+      "score": 0.2501875786537716,
+      "badge": false
+    },
+    {
+      "sourceRow": 1168965,
+      "tweetId": "1980210158",
+      "score": 0.33290038963595914,
+      "badge": false
+    },
+    {
+      "sourceRow": 522607,
+      "tweetId": "2192810184",
+      "score": 0.2707951060676534,
+      "badge": false
+    },
+    {
+      "sourceRow": 254508,
+      "tweetId": "1984270111",
+      "score": 0.3246734037368971,
+      "badge": false
+    },
+    {
+      "sourceRow": 957270,
+      "tweetId": "1825415506",
+      "score": 0.28184977927791816,
+      "badge": false
+    },
+    {
+      "sourceRow": 279633,
+      "tweetId": "1991843067",
+      "score": 0.2683326944786605,
+      "badge": false
+    },
+    {
+      "sourceRow": 974428,
+      "tweetId": "1833388428",
+      "score": 0.3489898619123965,
+      "badge": false
+    },
+    {
+      "sourceRow": 1400012,
+      "tweetId": "2054322492",
+      "score": 0.22541200561688526,
+      "badge": false
+    },
+    {
+      "sourceRow": 1113865,
+      "tweetId": "1972668388",
+      "score": 0.3732864734163291,
+      "badge": false
+    },
+    {
+      "sourceRow": 1172152,
+      "tweetId": "1980590937",
+      "score": 0.28670602683394536,
+      "badge": false
+    },
+    {
+      "sourceRow": 1248755,
+      "tweetId": "1995895828",
+      "score": 0.44333189386613203,
+      "badge": false
+    },
+    {
+      "sourceRow": 665423,
+      "tweetId": "2244888816",
+      "score": 0.34836518346094486,
+      "badge": false
+    },
+    {
+      "sourceRow": 1583875,
+      "tweetId": "2190489369",
+      "score": 0.34117004184107413,
+      "badge": false
+    },
+    {
+      "sourceRow": 928144,
+      "tweetId": "1759466359",
+      "score": 0.13984708912360005,
+      "badge": false
+    },
+    {
+      "sourceRow": 1284826,
+      "tweetId": "2002083960",
+      "score": 0.30091017742848103,
+      "badge": false
+    },
+    {
+      "sourceRow": 1508427,
+      "tweetId": "2174658614",
+      "score": 0.268090398005411,
+      "badge": false
+    },
+    {
+      "sourceRow": 1058597,
+      "tweetId": "1962962722",
+      "score": 0.22695259913257887,
+      "badge": false
+    },
+    {
+      "sourceRow": 894941,
+      "tweetId": "1692489762",
+      "score": 0.28376338316645167,
+      "badge": false
+    },
+    {
+      "sourceRow": 1148971,
+      "tweetId": "1978275500",
+      "score": 0.39026519048864633,
+      "badge": false
+    },
+    {
+      "sourceRow": 935149,
+      "tweetId": "1792668850",
+      "score": 0.295173737215647,
+      "badge": false
+    },
+    {
+      "sourceRow": 333779,
+      "tweetId": "2013419673",
+      "score": 0.38710530437508534,
+      "badge": false
+    },
+    {
+      "sourceRow": 1559559,
+      "tweetId": "2186106492",
+      "score": 0.3548897281783895,
+      "badge": false
+    },
+    {
+      "sourceRow": 995465,
+      "tweetId": "1835720681",
+      "score": 0.3210483563433146,
+      "badge": false
+    },
+    {
+      "sourceRow": 943865,
+      "tweetId": "1795270168",
+      "score": 0.29014573948279837,
+      "badge": false
+    },
+    {
+      "sourceRow": 543565,
+      "tweetId": "2200815255",
+      "score": 0.21461467131143197,
+      "badge": false
+    },
+    {
+      "sourceRow": 1576591,
+      "tweetId": "2189563275",
+      "score": 0.24531567947342153,
+      "badge": false
+    },
+    {
+      "sourceRow": 518500,
+      "tweetId": "2191560639",
+      "score": 0.13393870896490057,
+      "badge": false
+    },
+    {
+      "sourceRow": 1337273,
+      "tweetId": "2017542598",
+      "score": 0.1633262042960383,
+      "badge": false
+    },
+    {
+      "sourceRow": 581565,
+      "tweetId": "2214325096",
+      "score": 0.10937672595885232,
+      "badge": false
+    },
+    {
+      "sourceRow": 1093245,
+      "tweetId": "1970045090",
+      "score": 0.2919399840522228,
+      "badge": false
+    },
+    {
+      "sourceRow": 1016274,
+      "tweetId": "1881683724",
+      "score": 0.258619463363171,
+      "badge": false
+    },
+    {
+      "sourceRow": 1314387,
+      "tweetId": "2013900600",
+      "score": 0.06093243518845014,
+      "badge": false
+    },
+    {
+      "sourceRow": 501735,
+      "tweetId": "2187296344",
+      "score": 0.37631058230334374,
+      "badge": false
+    },
+    {
+      "sourceRow": 575873,
+      "tweetId": "2211284627",
+      "score": 0.3770142032769236,
+      "badge": false
+    },
+    {
+      "sourceRow": 922480,
+      "tweetId": "1754426457",
+      "score": 0.3256188782745635,
+      "badge": false
+    },
+    {
+      "sourceRow": 162495,
+      "tweetId": "1957557944",
+      "score": 0.47052334904234006,
+      "badge": false
+    },
+    {
+      "sourceRow": 1496413,
+      "tweetId": "2070129044",
+      "score": 0.5016625804871646,
+      "badge": false
+    },
+    {
+      "sourceRow": 599216,
+      "tweetId": "2220621911",
+      "score": 0.32100866034176023,
+      "badge": false
+    },
+    {
+      "sourceRow": 491769,
+      "tweetId": "2183940965",
+      "score": 0.8896334782276024,
+      "badge": true
+    },
+    {
+      "sourceRow": 569828,
+      "tweetId": "2208111543",
+      "score": 0.15985551651323415,
+      "badge": false
+    },
+    {
+      "sourceRow": 704324,
+      "tweetId": "2255998296",
+      "score": 0.463796209570513,
+      "badge": false
+    },
+    {
+      "sourceRow": 670480,
+      "tweetId": "2246577625",
+      "score": 0.18991353740512681,
+      "badge": false
+    },
+    {
+      "sourceRow": 1132782,
+      "tweetId": "1976074922",
+      "score": 0.26498202113265723,
+      "badge": false
+    },
+    {
+      "sourceRow": 168984,
+      "tweetId": "1962387559",
+      "score": 0.48798547269999004,
+      "badge": false
+    },
+    {
+      "sourceRow": 290192,
+      "tweetId": "1995287846",
+      "score": 0.21264751014244107,
+      "badge": false
+    },
+    {
+      "sourceRow": 316315,
+      "tweetId": "2002380509",
+      "score": 0.3074505354735874,
+      "badge": false
+    },
+    {
+      "sourceRow": 484991,
+      "tweetId": "2180978122",
+      "score": 0.22626791318216946,
+      "badge": false
+    },
+    {
+      "sourceRow": 803284,
+      "tweetId": "1468353129",
+      "score": 0.21501070719553925,
+      "badge": false
+    },
+    {
+      "sourceRow": 1455319,
+      "tweetId": "2063400039",
+      "score": 0.5801446346041093,
+      "badge": false
+    },
+    {
+      "sourceRow": 320456,
+      "tweetId": "2003358830",
+      "score": 0.4401472784433679,
+      "badge": false
+    },
+    {
+      "sourceRow": 1481469,
+      "tweetId": "2067070940",
+      "score": 0.4321354635572946,
+      "badge": false
+    },
+    {
+      "sourceRow": 448692,
+      "tweetId": "2069059261",
+      "score": 0.2554264638509812,
+      "badge": false
+    },
+    {
+      "sourceRow": 134698,
+      "tweetId": "1836316001",
+      "score": 0.34263745636836457,
+      "badge": false
+    },
+    {
+      "sourceRow": 870042,
+      "tweetId": "1678267690",
+      "score": 0.53951447354017,
+      "badge": false
+    },
+    {
+      "sourceRow": 854798,
+      "tweetId": "1573458029",
+      "score": 0.2583065982511193,
+      "badge": false
+    },
+    {
+      "sourceRow": 693909,
+      "tweetId": "2252856172",
+      "score": 0.38773180839755134,
+      "badge": false
+    },
+    {
+      "sourceRow": 1137939,
+      "tweetId": "1976798119",
+      "score": 0.3011164110998985,
+      "badge": false
+    },
+    {
+      "sourceRow": 977115,
+      "tweetId": "1833706030",
+      "score": 0.3820742124603251,
+      "badge": false
+    },
+    {
+      "sourceRow": 871942,
+      "tweetId": "1678848076",
+      "score": 0.19407031358748875,
+      "badge": false
+    },
+    {
+      "sourceRow": 130581,
+      "tweetId": "1835339133",
+      "score": 0.4748280584646236,
+      "badge": false
+    },
+    {
+      "sourceRow": 433764,
+      "tweetId": "2065031699",
+      "score": 0.1970903219645766,
+      "badge": false
+    },
+    {
+      "sourceRow": 881105,
+      "tweetId": "1685745118",
+      "score": 0.514770060134722,
+      "badge": false
+    },
+    {
+      "sourceRow": 816793,
+      "tweetId": "1551554719",
+      "score": 0.2426262277505985,
+      "badge": false
+    },
+    {
+      "sourceRow": 1224904,
+      "tweetId": "1990614902",
+      "score": 0.48899155340509115,
+      "badge": false
+    },
+    {
+      "sourceRow": 1458618,
+      "tweetId": "2063684970",
+      "score": 0.24608998425528156,
+      "badge": false
+    },
+    {
+      "sourceRow": 40962,
+      "tweetId": "1573921864",
+      "score": 0.596594052493762,
+      "badge": false
+    },
+    {
+      "sourceRow": 1207311,
+      "tweetId": "1988687072",
+      "score": 0.3986925417955307,
+      "badge": false
+    },
+    {
+      "sourceRow": 797717,
+      "tweetId": "2328274020",
+      "score": 0.4883893766012521,
+      "badge": false
+    },
+    {
+      "sourceRow": 1000300,
+      "tweetId": "1879976110",
+      "score": 0.2485793229919651,
+      "badge": false
+    },
+    {
+      "sourceRow": 12365,
+      "tweetId": "1551775365",
+      "score": 0.38344513568170424,
+      "badge": false
+    },
+    {
+      "sourceRow": 737692,
+      "tweetId": "2265300274",
+      "score": 0.2596213435087611,
+      "badge": false
+    },
+    {
+      "sourceRow": 626237,
+      "tweetId": "2230519632",
+      "score": 0.19000876594052143,
+      "badge": false
+    },
+    {
+      "sourceRow": 1580152,
+      "tweetId": "2190032684",
+      "score": 0.3616708027348559,
+      "badge": false
+    },
+    {
+      "sourceRow": 817862,
+      "tweetId": "1551907835",
+      "score": 0.23092848689593795,
+      "badge": false
+    },
+    {
+      "sourceRow": 878752,
+      "tweetId": "1685304306",
+      "score": 0.21803171159907248,
+      "badge": false
+    },
+    {
+      "sourceRow": 1128731,
+      "tweetId": "1975408373",
+      "score": 0.2296856578300612,
+      "badge": false
+    },
+    {
+      "sourceRow": 1567654,
+      "tweetId": "2188050510",
+      "score": 0.235185329169762,
+      "badge": false
+    },
+    {
+      "sourceRow": 1540640,
+      "tweetId": "2180524132",
+      "score": 0.42630261934282054,
+      "badge": false
+    },
+    {
+      "sourceRow": 1145323,
+      "tweetId": "1977762108",
+      "score": 0.3875107771942365,
+      "badge": false
+    },
+    {
+      "sourceRow": 1265113,
+      "tweetId": "1999377934",
+      "score": 0.3328603185207391,
+      "badge": false
+    },
+    {
+      "sourceRow": 462504,
+      "tweetId": "2174710546",
+      "score": 0.460124662456517,
+      "badge": false
+    },
+    {
+      "sourceRow": 1023892,
+      "tweetId": "1883096924",
+      "score": 0.32493134426421755,
+      "badge": false
+    },
+    {
+      "sourceRow": 460161,
+      "tweetId": "2072352180",
+      "score": 0.3082243449676737,
+      "badge": false
+    },
+    {
+      "sourceRow": 572387,
+      "tweetId": "2209265190",
+      "score": 0.2385091114035911,
+      "badge": false
+    },
+    {
+      "sourceRow": 914015,
+      "tweetId": "1752772434",
+      "score": 0.1403022289033484,
+      "badge": false
+    },
+    {
+      "sourceRow": 1018466,
+      "tweetId": "1882027045",
+      "score": 0.2223765062090928,
+      "badge": false
+    },
+    {
+      "sourceRow": 60870,
+      "tweetId": "1686530741",
+      "score": 0.31500726061043394,
+      "badge": false
+    },
+    {
+      "sourceRow": 815493,
+      "tweetId": "1551146642",
+      "score": 0.49457860408281756,
+      "badge": false
+    },
+    {
+      "sourceRow": 704915,
+      "tweetId": "2256198077",
+      "score": 0.21978213468004185,
+      "badge": false
+    },
+    {
+      "sourceRow": 1402730,
+      "tweetId": "2054763336",
+      "score": 0.1426957439929255,
+      "badge": false
+    },
+    {
+      "sourceRow": 1424264,
+      "tweetId": "2058844001",
+      "score": 0.15297508931691275,
+      "badge": false
+    },
+    {
+      "sourceRow": 847914,
+      "tweetId": "1564690420",
+      "score": 0.2689095180193125,
+      "badge": false
+    },
+    {
+      "sourceRow": 1518719,
+      "tweetId": "2175990687",
+      "score": 0.12679021777940064,
+      "badge": false
+    },
+    {
+      "sourceRow": 346124,
+      "tweetId": "2016079877",
+      "score": 0.21611730968098708,
+      "badge": false
+    },
+    {
+      "sourceRow": 980189,
+      "tweetId": "1834000725",
+      "score": 0.680788469155035,
+      "badge": false
+    },
+    {
+      "sourceRow": 267655,
+      "tweetId": "1989239685",
+      "score": 0.1897000935660816,
+      "badge": false
+    },
+    {
+      "sourceRow": 1304968,
+      "tweetId": "2010892450",
+      "score": 0.742547118809839,
+      "badge": true
+    },
+    {
+      "sourceRow": 1120139,
+      "tweetId": "1973896832",
+      "score": 0.24310758910996072,
+      "badge": false
+    },
+    {
+      "sourceRow": 56553,
+      "tweetId": "1685438620",
+      "score": 0.3964644027199621,
+      "badge": false
+    },
+    {
+      "sourceRow": 826321,
+      "tweetId": "1556648399",
+      "score": 0.5323600742117055,
+      "badge": false
+    },
+    {
+      "sourceRow": 1241290,
+      "tweetId": "1993991304",
+      "score": 0.285083011428503,
+      "badge": false
+    },
+    {
+      "sourceRow": 1183616,
+      "tweetId": "1982451230",
+      "score": 0.277814968159793,
+      "badge": false
+    },
+    {
+      "sourceRow": 1390412,
+      "tweetId": "2053216484",
+      "score": 0.2454585802540266,
+      "badge": false
+    },
+    {
+      "sourceRow": 56838,
+      "tweetId": "1685512636",
+      "score": 0.26215945632160487,
+      "badge": false
+    },
+    {
+      "sourceRow": 176051,
+      "tweetId": "1965212473",
+      "score": 0.505250827957468,
+      "badge": false
+    },
+    {
+      "sourceRow": 1347944,
+      "tweetId": "2044734674",
+      "score": 0.3086747888198225,
+      "badge": false
+    },
+    {
+      "sourceRow": 898867,
+      "tweetId": "1693700071",
+      "score": 0.3545900246023108,
+      "badge": false
+    },
+    {
+      "sourceRow": 284583,
+      "tweetId": "1993320304",
+      "score": 0.2301809338090912,
+      "badge": false
+    },
+    {
+      "sourceRow": 968252,
+      "tweetId": "1827846501",
+      "score": 0.3650035081900431,
+      "badge": false
+    },
+    {
+      "sourceRow": 381114,
+      "tweetId": "2052712864",
+      "score": 0.6203766363117224,
+      "badge": false
+    },
+    {
+      "sourceRow": 105455,
+      "tweetId": "1823045908",
+      "score": 0.3418678650941391,
+      "badge": false
+    },
+    {
+      "sourceRow": 545588,
+      "tweetId": "2201485774",
+      "score": 0.279826106197474,
+      "badge": false
+    },
+    {
+      "sourceRow": 795039,
+      "tweetId": "2327209108",
+      "score": 0.2686982620746924,
+      "badge": false
+    },
+    {
+      "sourceRow": 686509,
+      "tweetId": "2251046389",
+      "score": 0.2686995853107456,
+      "badge": false
+    },
+    {
+      "sourceRow": 443884,
+      "tweetId": "2067678731",
+      "score": 0.5944517511039716,
+      "badge": false
+    },
+    {
+      "sourceRow": 953574,
+      "tweetId": "1824674578",
+      "score": 0.2203637471862763,
+      "badge": false
+    },
+    {
+      "sourceRow": 685446,
+      "tweetId": "2250777208",
+      "score": 0.3633264195759501,
+      "badge": false
+    },
+    {
+      "sourceRow": 707790,
+      "tweetId": "2257104824",
+      "score": 0.2970360556253163,
+      "badge": false
+    },
+    {
+      "sourceRow": 1596415,
+      "tweetId": "2192652116",
+      "score": 0.27618386735316475,
+      "badge": false
+    },
+    {
+      "sourceRow": 795086,
+      "tweetId": "2327230547",
+      "score": 0.14598429149026784,
+      "badge": false
+    },
+    {
+      "sourceRow": 583547,
+      "tweetId": "2214979812",
+      "score": 0.3579855097278154,
+      "badge": false
+    },
+    {
+      "sourceRow": 1577079,
+      "tweetId": "2189630707",
+      "score": 0.45068238856850434,
+      "badge": false
+    },
+    {
+      "sourceRow": 884086,
+      "tweetId": "1686249026",
+      "score": 0.31073822766956494,
+      "badge": false
+    },
+    {
+      "sourceRow": 529052,
+      "tweetId": "2195320049",
+      "score": 0.42191026791028535,
+      "badge": false
+    },
+    {
+      "sourceRow": 171770,
+      "tweetId": "1963346526",
+      "score": 0.2214069552330471,
+      "badge": false
+    },
+    {
+      "sourceRow": 986305,
+      "tweetId": "1834558602",
+      "score": 0.34055254770754906,
+      "badge": false
+    },
+    {
+      "sourceRow": 40650,
+      "tweetId": "1573839115",
+      "score": 0.4786539445938469,
+      "badge": false
+    },
+    {
+      "sourceRow": 1570818,
+      "tweetId": "2188664853",
+      "score": 0.4327387356327517,
+      "badge": false
+    },
+    {
+      "sourceRow": 1131244,
+      "tweetId": "1975830496",
+      "score": 0.27033971827012965,
+      "badge": false
+    },
+    {
+      "sourceRow": 109232,
+      "tweetId": "1824501513",
+      "score": 0.28368415878585895,
+      "badge": false
+    },
+    {
+      "sourceRow": 733921,
+      "tweetId": "2264429340",
+      "score": 0.40362486899531275,
+      "badge": false
+    },
+    {
+      "sourceRow": 470228,
+      "tweetId": "2176377887",
+      "score": 0.4759225367315348,
+      "badge": false
+    },
+    {
+      "sourceRow": 1363451,
+      "tweetId": "2049518836",
+      "score": 0.2034275247197248,
+      "badge": false
+    },
+    {
+      "sourceRow": 143904,
+      "tweetId": "1881841472",
+      "score": 0.3920011368667341,
+      "badge": false
+    },
+    {
+      "sourceRow": 1366829,
+      "tweetId": "2050284016",
+      "score": 0.18063654436640258,
+      "badge": false
+    },
+    {
+      "sourceRow": 84428,
+      "tweetId": "1753594028",
+      "score": 0.20104518841554087,
+      "badge": false
+    },
+    {
+      "sourceRow": 1581742,
+      "tweetId": "2190224298",
+      "score": 0.3010221750259757,
+      "badge": false
+    },
+    {
+      "sourceRow": 65075,
+      "tweetId": "1690796768",
+      "score": 0.48977454386215635,
+      "badge": false
+    },
+    {
+      "sourceRow": 518591,
+      "tweetId": "2191581822",
+      "score": 0.26952386320781574,
+      "badge": false
+    },
+    {
+      "sourceRow": 418090,
+      "tweetId": "2061685238",
+      "score": 0.4852133017569372,
+      "badge": false
+    },
+    {
+      "sourceRow": 42740,
+      "tweetId": "1676224237",
+      "score": 0.14014905751801707,
+      "badge": false
+    },
+    {
+      "sourceRow": 1303036,
+      "tweetId": "2008967648",
+      "score": 0.5411654029358601,
+      "badge": false
+    },
+    {
+      "sourceRow": 319569,
+      "tweetId": "2003084574",
+      "score": 0.25479109673250505,
+      "badge": false
+    },
+    {
+      "sourceRow": 500266,
+      "tweetId": "2186786647",
+      "score": 0.4107805086462397,
+      "badge": false
+    },
+    {
+      "sourceRow": 264705,
+      "tweetId": "1986947128",
+      "score": 0.13308836623845038,
+      "badge": false
+    },
+    {
+      "sourceRow": 993130,
+      "tweetId": "1835352940",
+      "score": 0.16632117753052983,
+      "badge": false
+    },
+    {
+      "sourceRow": 1403957,
+      "tweetId": "2054952050",
+      "score": 0.38859323114695066,
+      "badge": false
+    },
+    {
+      "sourceRow": 239893,
+      "tweetId": "1980715937",
+      "score": 0.37698476056426694,
+      "badge": false
+    },
+    {
+      "sourceRow": 1182730,
+      "tweetId": "1982298635",
+      "score": 0.2730814879487255,
+      "badge": false
+    },
+    {
+      "sourceRow": 457105,
+      "tweetId": "2071475259",
+      "score": 0.2970496136590338,
+      "badge": false
+    },
+    {
+      "sourceRow": 975247,
+      "tweetId": "1833486288",
+      "score": 0.16676125811169865,
+      "badge": false
+    },
+    {
+      "sourceRow": 1466885,
+      "tweetId": "2064532356",
+      "score": 0.38073560891946334,
+      "badge": false
+    },
+    {
+      "sourceRow": 537382,
+      "tweetId": "2198744999",
+      "score": 0.2148972620388186,
+      "badge": false
+    },
+    {
+      "sourceRow": 773630,
+      "tweetId": "2303332392",
+      "score": 0.37631411480453264,
+      "badge": false
+    },
+    {
+      "sourceRow": 351880,
+      "tweetId": "2018847715",
+      "score": 0.4878815300020168,
+      "badge": false
+    },
+    {
+      "sourceRow": 1270650,
+      "tweetId": "2000430767",
+      "score": 0.19795730408563025,
+      "badge": false
+    },
+    {
+      "sourceRow": 1273491,
+      "tweetId": "2000852699",
+      "score": 0.31489847174925883,
+      "badge": false
+    },
+    {
+      "sourceRow": 1568514,
+      "tweetId": "2188228160",
+      "score": 0.3857455466920628,
+      "badge": false
+    },
+    {
+      "sourceRow": 1506505,
+      "tweetId": "2169499469",
+      "score": 0.3549854238625242,
+      "badge": false
+    },
+    {
+      "sourceRow": 240193,
+      "tweetId": "1980824455",
+      "score": 0.22630349540528874,
+      "badge": false
+    },
+    {
+      "sourceRow": 343442,
+      "tweetId": "2015462806",
+      "score": 0.49988892048988826,
+      "badge": false
+    },
+    {
+      "sourceRow": 652296,
+      "tweetId": "2238170203",
+      "score": 0.29554782451411254,
+      "badge": false
+    },
+    {
+      "sourceRow": 226700,
+      "tweetId": "1977906128",
+      "score": 0.3871207023084171,
+      "badge": false
+    },
+    {
+      "sourceRow": 1213590,
+      "tweetId": "1989364678",
+      "score": 0.42162925927748496,
+      "badge": false
+    },
+    {
+      "sourceRow": 53852,
+      "tweetId": "1680777834",
+      "score": 0.4571332023233937,
+      "badge": false
+    },
+    {
+      "sourceRow": 654222,
+      "tweetId": "2239321004",
+      "score": 0.2449126113372361,
+      "badge": false
+    },
+    {
+      "sourceRow": 1207534,
+      "tweetId": "1988713231",
+      "score": 0.35030250002078295,
+      "badge": false
+    },
+    {
+      "sourceRow": 1420501,
+      "tweetId": "2058161415",
+      "score": 0.46407692629910663,
+      "badge": false
+    },
+    {
+      "sourceRow": 787076,
+      "tweetId": "2324804485",
+      "score": 0.3958559029650365,
+      "badge": false
+    },
+    {
+      "sourceRow": 831845,
+      "tweetId": "1557498732",
+      "score": 0.40010499219913637,
+      "badge": false
+    },
+    {
+      "sourceRow": 1499495,
+      "tweetId": "2070845151",
+      "score": 0.2128209072667245,
+      "badge": false
+    },
+    {
+      "sourceRow": 415928,
+      "tweetId": "2061183964",
+      "score": 0.5527040171185011,
+      "badge": false
+    },
+    {
+      "sourceRow": 159377,
+      "tweetId": "1956825963",
+      "score": 0.2925343763735393,
+      "badge": false
+    },
+    {
+      "sourceRow": 1241720,
+      "tweetId": "1994058295",
+      "score": 0.30919258392845655,
+      "badge": false
+    },
+    {
+      "sourceRow": 1448324,
+      "tweetId": "2062722548",
+      "score": 0.42379002141233996,
+      "badge": false
+    },
+    {
+      "sourceRow": 1315423,
+      "tweetId": "2014033529",
+      "score": 0.2670383894538838,
+      "badge": false
+    },
+    {
+      "sourceRow": 509293,
+      "tweetId": "2189372052",
+      "score": 0.3338572213987544,
+      "badge": false
+    },
+    {
+      "sourceRow": 213703,
+      "tweetId": "1975064899",
+      "score": 0.2197872932592246,
+      "badge": false
+    },
+    {
+      "sourceRow": 1462120,
+      "tweetId": "2063998593",
+      "score": 0.5654269333268287,
+      "badge": false
+    },
+    {
+      "sourceRow": 632465,
+      "tweetId": "2232684468",
+      "score": 0.22763815213703686,
+      "badge": false
+    },
+    {
+      "sourceRow": 1434996,
+      "tweetId": "2060733230",
+      "score": 0.3969646059643517,
+      "badge": false
+    },
+    {
+      "sourceRow": 1259155,
+      "tweetId": "1998049239",
+      "score": 0.332527322761535,
+      "badge": false
+    },
+    {
+      "sourceRow": 253871,
+      "tweetId": "1984095347",
+      "score": 0.21021014798279056,
+      "badge": false
+    },
+    {
+      "sourceRow": 1186847,
+      "tweetId": "1983050342",
+      "score": 0.5342135026071485,
+      "badge": false
+    },
+    {
+      "sourceRow": 86129,
+      "tweetId": "1754025741",
+      "score": 0.2864023537747821,
+      "badge": false
+    },
+    {
+      "sourceRow": 728140,
+      "tweetId": "2262992219",
+      "score": 0.29384849062455726,
+      "badge": false
+    },
+    {
+      "sourceRow": 1117248,
+      "tweetId": "1973383424",
+      "score": 0.41420894531415076,
+      "badge": false
+    },
+    {
+      "sourceRow": 898374,
+      "tweetId": "1693585041",
+      "score": 0.3763217841120702,
+      "badge": false
+    },
+    {
+      "sourceRow": 1387311,
+      "tweetId": "2052922003",
+      "score": 0.220397579063361,
+      "badge": false
+    },
+    {
+      "sourceRow": 777144,
+      "tweetId": "2322339596",
+      "score": 0.26576488611896837,
+      "badge": false
+    },
+    {
+      "sourceRow": 144613,
+      "tweetId": "1882004442",
+      "score": 0.18690350064291816,
+      "badge": false
+    },
+    {
+      "sourceRow": 1061077,
+      "tweetId": "1963660283",
+      "score": 0.31273638737820536,
+      "badge": false
+    },
+    {
+      "sourceRow": 1357997,
+      "tweetId": "2048117475",
+      "score": 0.2194965941175273,
+      "badge": false
+    },
+    {
+      "sourceRow": 715614,
+      "tweetId": "2259471087",
+      "score": 0.6073501051977634,
+      "badge": false
+    },
+    {
+      "sourceRow": 26534,
+      "tweetId": "1558788716",
+      "score": 0.2786116410869547,
+      "badge": false
+    },
+    {
+      "sourceRow": 880928,
+      "tweetId": "1685725034",
+      "score": 0.41169518112599335,
+      "badge": false
+    },
+    {
+      "sourceRow": 1028028,
+      "tweetId": "1932546529",
+      "score": 0.7020377672474404,
+      "badge": false
+    },
+    {
+      "sourceRow": 221332,
+      "tweetId": "1976804543",
+      "score": 0.26989153819658895,
+      "badge": false
+    },
+    {
+      "sourceRow": 909165,
+      "tweetId": "1751107439",
+      "score": 0.41853746998426833,
+      "badge": false
+    },
+    {
+      "sourceRow": 759564,
+      "tweetId": "2296274312",
+      "score": 0.5757367784240768,
+      "badge": false
+    },
+    {
+      "sourceRow": 1332919,
+      "tweetId": "2016307632",
+      "score": 0.21213992091814232,
+      "badge": false
+    },
+    {
+      "sourceRow": 964144,
+      "tweetId": "1827501304",
+      "score": 0.7708987257981195,
+      "badge": true
+    },
+    {
+      "sourceRow": 1483334,
+      "tweetId": "2067451511",
+      "score": 0.47899774546528257,
+      "badge": false
+    },
+    {
+      "sourceRow": 320846,
+      "tweetId": "2003527864",
+      "score": 0.253071294578791,
+      "badge": false
+    },
+    {
+      "sourceRow": 913283,
+      "tweetId": "1752564030",
+      "score": 0.21632541017120507,
+      "badge": false
+    },
+    {
+      "sourceRow": 369386,
+      "tweetId": "2049864545",
+      "score": 0.30231809461467307,
+      "badge": false
+    },
+    {
+      "sourceRow": 1538881,
+      "tweetId": "2179973539",
+      "score": 0.3873241236393056,
+      "badge": false
+    },
+    {
+      "sourceRow": 1094183,
+      "tweetId": "1970126039",
+      "score": 0.1934796688460348,
+      "badge": false
+    },
+    {
+      "sourceRow": 1364109,
+      "tweetId": "2049669742",
+      "score": 0.39513053159974665,
+      "badge": false
+    },
+    {
+      "sourceRow": 566404,
+      "tweetId": "2206839415",
+      "score": 0.43142539610929254,
+      "badge": false
+    },
+    {
+      "sourceRow": 1291662,
+      "tweetId": "2002917196",
+      "score": 0.46545556128169496,
+      "badge": false
+    },
+    {
+      "sourceRow": 1128631,
+      "tweetId": "1975391893",
+      "score": 0.6371350049863955,
+      "badge": false
+    },
+    {
+      "sourceRow": 1013968,
+      "tweetId": "1881381612",
+      "score": 0.21935183250880486,
+      "badge": false
+    },
+    {
+      "sourceRow": 974911,
+      "tweetId": "1833442684",
+      "score": 0.3643546324579953,
+      "badge": false
+    },
+    {
+      "sourceRow": 913466,
+      "tweetId": "1752618521",
+      "score": 0.20597011821012073,
+      "badge": false
+    },
+    {
+      "sourceRow": 1533074,
+      "tweetId": "2178411665",
+      "score": 0.3375415606642504,
+      "badge": false
+    },
+    {
+      "sourceRow": 1242510,
+      "tweetId": "1994252399",
+      "score": 0.4703206790590988,
+      "badge": false
+    },
+    {
+      "sourceRow": 562867,
+      "tweetId": "2205767700",
+      "score": 0.5808048750563871,
+      "badge": false
+    },
+    {
+      "sourceRow": 675922,
+      "tweetId": "2248241111",
+      "score": 0.15973061723420082,
+      "badge": false
+    },
+    {
+      "sourceRow": 514841,
+      "tweetId": "2190713289",
+      "score": 0.2916382389240322,
+      "badge": false
+    },
+    {
+      "sourceRow": 181746,
+      "tweetId": "1966963914",
+      "score": 0.2706928179323564,
+      "badge": false
+    },
+    {
+      "sourceRow": 584955,
+      "tweetId": "2215451868",
+      "score": 0.2471206899228944,
+      "badge": false
+    },
+    {
+      "sourceRow": 945401,
+      "tweetId": "1796904220",
+      "score": 0.42532263261353537,
+      "badge": false
+    },
+    {
+      "sourceRow": 511419,
+      "tweetId": "2189893472",
+      "score": 0.21354650810746478,
+      "badge": false
+    },
+    {
+      "sourceRow": 1573863,
+      "tweetId": "2189154613",
+      "score": 0.2658975001742999,
+      "badge": false
+    },
+    {
+      "sourceRow": 974565,
+      "tweetId": "1833400802",
+      "score": 0.4699133818951546,
+      "badge": false
+    },
+    {
+      "sourceRow": 1195062,
+      "tweetId": "1984551421",
+      "score": 0.4712228427799411,
+      "badge": false
+    },
+    {
+      "sourceRow": 1279959,
+      "tweetId": "2001587435",
+      "score": 0.3168634920584031,
+      "badge": false
+    },
+    {
+      "sourceRow": 1401293,
+      "tweetId": "2054531022",
+      "score": 0.230002838506984,
+      "badge": false
+    },
+    {
+      "sourceRow": 794799,
+      "tweetId": "2327125582",
+      "score": 0.28447566310780426,
+      "badge": false
+    },
+    {
+      "sourceRow": 705475,
+      "tweetId": "2256372240",
+      "score": 0.2059914769439097,
+      "badge": false
+    },
+    {
+      "sourceRow": 60189,
+      "tweetId": "1686334363",
+      "score": 0.24285396703088796,
+      "badge": false
+    },
+    {
+      "sourceRow": 1036636,
+      "tweetId": "1956375440",
+      "score": 0.34365118579316367,
+      "badge": false
+    },
+    {
+      "sourceRow": 381346,
+      "tweetId": "2052765509",
+      "score": 0.3646436529942753,
+      "badge": false
+    },
+    {
+      "sourceRow": 1022467,
+      "tweetId": "1882794838",
+      "score": 0.310501308490743,
+      "badge": false
+    },
+    {
+      "sourceRow": 444848,
+      "tweetId": "2067953120",
+      "score": 0.1997017935740865,
+      "badge": false
+    },
+    {
+      "sourceRow": 744122,
+      "tweetId": "2267043678",
+      "score": 0.3457493755889921,
+      "badge": false
+    },
+    {
+      "sourceRow": 541805,
+      "tweetId": "2200214580",
+      "score": 0.2361045033916466,
+      "badge": false
+    },
+    {
+      "sourceRow": 713743,
+      "tweetId": "2258920573",
+      "score": 0.49972181362208057,
+      "badge": false
+    },
+    {
+      "sourceRow": 586487,
+      "tweetId": "2215982030",
+      "score": 0.4750406430225683,
+      "badge": false
+    },
+    {
+      "sourceRow": 1250228,
+      "tweetId": "1996255130",
+      "score": 0.28414166651258754,
+      "badge": false
+    },
+    {
+      "sourceRow": 1470489,
+      "tweetId": "2065057172",
+      "score": 0.21780655488387024,
+      "badge": false
+    },
+    {
+      "sourceRow": 579378,
+      "tweetId": "2213456880",
+      "score": 0.5890818326759472,
+      "badge": false
+    },
+    {
+      "sourceRow": 1165579,
+      "tweetId": "1979856431",
+      "score": 0.4376321735551822,
+      "badge": false
+    },
+    {
+      "sourceRow": 21289,
+      "tweetId": "1557251491",
+      "score": 0.3548077235726369,
+      "badge": false
+    },
+    {
+      "sourceRow": 1083446,
+      "tweetId": "1968860848",
+      "score": 0.42602565145615234,
+      "badge": false
+    },
+    {
+      "sourceRow": 400675,
+      "tweetId": "2057470863",
+      "score": 0.31342691376560383,
+      "badge": false
+    },
+    {
+      "sourceRow": 179544,
+      "tweetId": "1966287130",
+      "score": 0.24443341112267974,
+      "badge": false
+    },
+    {
+      "sourceRow": 506161,
+      "tweetId": "2188577240",
+      "score": 0.44373764980829,
+      "badge": false
+    },
+    {
+      "sourceRow": 1510107,
+      "tweetId": "2174907599",
+      "score": 0.2803130095644186,
+      "badge": false
+    },
+    {
+      "sourceRow": 852342,
+      "tweetId": "1572938764",
+      "score": 0.48852152879714306,
+      "badge": false
+    },
+    {
+      "sourceRow": 1024623,
+      "tweetId": "1883304400",
+      "score": 0.20835572159782897,
+      "badge": false
+    },
+    {
+      "sourceRow": 1164289,
+      "tweetId": "1979748577",
+      "score": 0.27206315947504583,
+      "badge": false
+    },
+    {
+      "sourceRow": 1589987,
+      "tweetId": "2191324900",
+      "score": 0.4069818227972985,
+      "badge": false
+    },
+    {
+      "sourceRow": 503996,
+      "tweetId": "2188004009",
+      "score": 0.6313070548607626,
+      "badge": false
+    },
+    {
+      "sourceRow": 1448313,
+      "tweetId": "2062722145",
+      "score": 0.23499286087484533,
+      "badge": false
+    },
+    {
+      "sourceRow": 998440,
+      "tweetId": "1836263795",
+      "score": 0.40055651389645236,
+      "badge": false
+    },
+    {
+      "sourceRow": 1354557,
+      "tweetId": "2047208093",
+      "score": 0.23824549004709486,
+      "badge": false
+    },
+    {
+      "sourceRow": 1492842,
+      "tweetId": "2069363517",
+      "score": 0.3327644876343447,
+      "badge": false
+    },
+    {
+      "sourceRow": 1029327,
+      "tweetId": "1932760108",
+      "score": 0.3793442596200089,
+      "badge": false
+    },
+    {
+      "sourceRow": 939891,
+      "tweetId": "1793801137",
+      "score": 0.19996471664529908,
+      "badge": false
+    },
+    {
+      "sourceRow": 36162,
+      "tweetId": "1565568370",
+      "score": 0.45374969758375605,
+      "badge": false
+    },
+    {
+      "sourceRow": 195148,
+      "tweetId": "1970440883",
+      "score": 0.2092582584082659,
+      "badge": false
+    },
+    {
+      "sourceRow": 617057,
+      "tweetId": "2226903822",
+      "score": 0.16913878774664604,
+      "badge": false
+    },
+    {
+      "sourceRow": 464722,
+      "tweetId": "2175187602",
+      "score": 0.22143206900214388,
+      "badge": false
+    },
+    {
+      "sourceRow": 848091,
+      "tweetId": "1564733869",
+      "score": 0.25077802666400345,
+      "badge": false
+    },
+    {
+      "sourceRow": 1450783,
+      "tweetId": "2062973970",
+      "score": 0.36121351798851925,
+      "badge": false
+    },
+    {
+      "sourceRow": 510248,
+      "tweetId": "2189608555",
+      "score": 0.27148033201280436,
+      "badge": false
+    },
+    {
+      "sourceRow": 642161,
+      "tweetId": "2235423800",
+      "score": 0.1743688688859292,
+      "badge": false
+    },
+    {
+      "sourceRow": 1392426,
+      "tweetId": "2053413448",
+      "score": 0.24208922391276944,
+      "badge": false
+    },
+    {
+      "sourceRow": 1219611,
+      "tweetId": "1989963113",
+      "score": 0.22856437335238114,
+      "badge": false
+    },
+    {
+      "sourceRow": 773892,
+      "tweetId": "2306278939",
+      "score": 0.2060414943410114,
+      "badge": false
+    },
+    {
+      "sourceRow": 992500,
+      "tweetId": "1835259627",
+      "score": 0.3506707474519261,
+      "badge": false
+    },
+    {
+      "sourceRow": 1160717,
+      "tweetId": "1979451229",
+      "score": 0.4050464928334843,
+      "badge": false
+    },
+    {
+      "sourceRow": 1113424,
+      "tweetId": "1972596116",
+      "score": 0.39203546189847754,
+      "badge": false
+    },
+    {
+      "sourceRow": 720912,
+      "tweetId": "2261030342",
+      "score": 0.22504394483816614,
+      "badge": false
+    },
+    {
+      "sourceRow": 892347,
+      "tweetId": "1691161575",
+      "score": 0.16608033647790435,
+      "badge": false
+    },
+    {
+      "sourceRow": 1564340,
+      "tweetId": "2187275986",
+      "score": 0.34478778776600066,
+      "badge": false
+    },
+    {
+      "sourceRow": 1154249,
+      "tweetId": "1978899562",
+      "score": 0.2690560306024593,
+      "badge": false
+    },
+    {
+      "sourceRow": 693720,
+      "tweetId": "2252806491",
+      "score": 0.47250541054215023,
+      "badge": false
+    },
+    {
+      "sourceRow": 737801,
+      "tweetId": "2265322804",
+      "score": 0.6453641924400809,
+      "badge": false
+    },
+    {
+      "sourceRow": 1473994,
+      "tweetId": "2065645763",
+      "score": 0.16268083472935208,
+      "badge": false
+    },
+    {
+      "sourceRow": 951573,
+      "tweetId": "1824268140",
+      "score": 0.4629723769573135,
+      "badge": false
+    },
+    {
+      "sourceRow": 568153,
+      "tweetId": "2207438457",
+      "score": 0.14271234777217245,
+      "badge": false
+    },
+    {
+      "sourceRow": 643036,
+      "tweetId": "2235660249",
+      "score": 0.32192238620593383,
+      "badge": false
+    },
+    {
+      "sourceRow": 527232,
+      "tweetId": "2194581945",
+      "score": 0.3555944064989498,
+      "badge": false
+    },
+    {
+      "sourceRow": 483474,
+      "tweetId": "2180413246",
+      "score": 0.23701267836896112,
+      "badge": false
+    },
+    {
+      "sourceRow": 253034,
+      "tweetId": "1983889258",
+      "score": 0.2849806633774304,
+      "badge": false
+    },
+    {
+      "sourceRow": 1512643,
+      "tweetId": "2175249750",
+      "score": 0.2852712054429162,
+      "badge": false
+    },
+    {
+      "sourceRow": 403879,
+      "tweetId": "2058289090",
+      "score": 0.47851880329732915,
+      "badge": false
+    },
+    {
+      "sourceRow": 661753,
+      "tweetId": "2243318553",
+      "score": 0.3433489327360703,
+      "badge": false
+    },
+    {
+      "sourceRow": 250725,
+      "tweetId": "1983288186",
+      "score": 0.29491761983156045,
+      "badge": false
+    },
+    {
+      "sourceRow": 1557935,
+      "tweetId": "2185709320",
+      "score": 0.1397752716903003,
+      "badge": false
+    },
+    {
+      "sourceRow": 1123789,
+      "tweetId": "1974561206",
+      "score": 0.4759224775652894,
+      "badge": false
+    },
+    {
+      "sourceRow": 1598428,
+      "tweetId": "2193180452",
+      "score": 0.4805195064082252,
+      "badge": false
+    },
+    {
+      "sourceRow": 1447378,
+      "tweetId": "2062614904",
+      "score": 0.2307481674838248,
+      "badge": false
+    },
+    {
+      "sourceRow": 388288,
+      "tweetId": "2054200219",
+      "score": 0.10360889618430055,
+      "badge": false
+    },
+    {
+      "sourceRow": 401691,
+      "tweetId": "2057741890",
+      "score": 0.2344700518529755,
+      "badge": false
+    },
+    {
+      "sourceRow": 453792,
+      "tweetId": "2070422644",
+      "score": 0.15085556645552403,
+      "badge": false
+    },
+    {
+      "sourceRow": 1548967,
+      "tweetId": "2183200670",
+      "score": 0.20256631198098698,
+      "badge": false
+    },
+    {
+      "sourceRow": 1015439,
+      "tweetId": "1881566658",
+      "score": 0.384760120867135,
+      "badge": false
+    },
+    {
+      "sourceRow": 579862,
+      "tweetId": "2213632489",
+      "score": 0.5043698661681099,
+      "badge": false
+    },
+    {
+      "sourceRow": 1519565,
+      "tweetId": "2176093024",
+      "score": 0.2756672073647004,
+      "badge": false
+    },
+    {
+      "sourceRow": 1236454,
+      "tweetId": "1992814115",
+      "score": 0.23378332820742345,
+      "badge": false
+    },
+    {
+      "sourceRow": 1594272,
+      "tweetId": "2192121400",
+      "score": 0.19366649340788913,
+      "badge": false
+    },
+    {
+      "sourceRow": 1100244,
+      "tweetId": "1970646296",
+      "score": 0.2719500298495574,
+      "badge": false
+    },
+    {
+      "sourceRow": 1251561,
+      "tweetId": "1996536801",
+      "score": 0.4470764283985865,
+      "badge": false
+    },
+    {
+      "sourceRow": 593492,
+      "tweetId": "2218251138",
+      "score": 0.33819075187258446,
+      "badge": false
+    },
+    {
+      "sourceRow": 210819,
+      "tweetId": "1974332422",
+      "score": 0.41629932142004383,
+      "badge": false
+    },
+    {
+      "sourceRow": 407095,
+      "tweetId": "2059090512",
+      "score": 0.4635648120421421,
+      "badge": false
+    },
+    {
+      "sourceRow": 621274,
+      "tweetId": "2228744918",
+      "score": 0.46504546677155467,
+      "badge": false
+    },
+    {
+      "sourceRow": 477067,
+      "tweetId": "2178066717",
+      "score": 0.33665268827063716,
+      "badge": false
+    },
+    {
+      "sourceRow": 756823,
+      "tweetId": "2289551057",
+      "score": 0.22006851373140826,
+      "badge": false
+    },
+    {
+      "sourceRow": 376317,
+      "tweetId": "2051648779",
+      "score": 0.22263382459575556,
+      "badge": false
+    },
+    {
+      "sourceRow": 633902,
+      "tweetId": "2233148620",
+      "score": 0.32573271843161106,
+      "badge": false
+    },
+    {
+      "sourceRow": 29672,
+      "tweetId": "1563554107",
+      "score": 0.35127709908861665,
+      "badge": false
+    },
+    {
+      "sourceRow": 1484823,
+      "tweetId": "2067742328",
+      "score": 0.42372367584730686,
+      "badge": false
+    },
+    {
+      "sourceRow": 265464,
+      "tweetId": "1988807164",
+      "score": 0.5013332435681709,
+      "badge": false
+    },
+    {
+      "sourceRow": 575273,
+      "tweetId": "2210981602",
+      "score": 0.2507584792050501,
+      "badge": false
+    },
+    {
+      "sourceRow": 95454,
+      "tweetId": "1791997108",
+      "score": 0.5144028993798623,
+      "badge": false
+    },
+    {
+      "sourceRow": 114350,
+      "tweetId": "1826245755",
+      "score": 0.3118355285316136,
+      "badge": false
+    },
+    {
+      "sourceRow": 1160478,
+      "tweetId": "1979429929",
+      "score": 0.497339971030979,
+      "badge": false
+    },
+    {
+      "sourceRow": 612655,
+      "tweetId": "2225055960",
+      "score": 0.4331572586719697,
+      "badge": false
+    },
+    {
+      "sourceRow": 1462591,
+      "tweetId": "2064046782",
+      "score": 0.4473676052945119,
+      "badge": false
+    },
+    {
+      "sourceRow": 264828,
+      "tweetId": "1986979928",
+      "score": 0.23868520981295113,
+      "badge": false
+    },
+    {
+      "sourceRow": 1337710,
+      "tweetId": "2017704364",
+      "score": 0.41470738870134677,
+      "badge": false
+    },
+    {
+      "sourceRow": 1578720,
+      "tweetId": "2189849962",
+      "score": 0.44046214772410447,
+      "badge": false
+    },
+    {
+      "sourceRow": 1029448,
+      "tweetId": "1932775095",
+      "score": 0.2184586564141698,
+      "badge": false
+    },
+    {
+      "sourceRow": 215142,
+      "tweetId": "1975398519",
+      "score": 0.29882394180603755,
+      "badge": false
+    },
+    {
+      "sourceRow": 25723,
+      "tweetId": "1558449526",
+      "score": 0.6506791405038984,
+      "badge": false
+    },
+    {
+      "sourceRow": 1203900,
+      "tweetId": "1986153710",
+      "score": 0.10838017512349313,
+      "badge": false
+    },
+    {
+      "sourceRow": 596303,
+      "tweetId": "2218984996",
+      "score": 0.3710378919251024,
+      "badge": false
+    },
+    {
+      "sourceRow": 984397,
+      "tweetId": "1834382671",
+      "score": 0.2855166360331113,
+      "badge": false
+    },
+    {
+      "sourceRow": 1003937,
+      "tweetId": "1880363805",
+      "score": 0.34757246399296654,
+      "badge": false
+    },
+    {
+      "sourceRow": 923731,
+      "tweetId": "1754790543",
+      "score": 0.2717997791129546,
+      "badge": false
+    },
+    {
+      "sourceRow": 714513,
+      "tweetId": "2259150930",
+      "score": 0.5371704057292266,
+      "badge": false
+    },
+    {
+      "sourceRow": 386639,
+      "tweetId": "2053836345",
+      "score": 0.304470903683112,
+      "badge": false
+    },
+    {
+      "sourceRow": 107745,
+      "tweetId": "1824054026",
+      "score": 0.2527426142795382,
+      "badge": false
+    }
+  ]
+}

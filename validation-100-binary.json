@@ -1,0 +1,734 @@
+{
+  "datasetUrl": "https://huggingface.co/datasets/redasers/Unmasking-the-Imposters/resolve/48d1eee50c389d12f49bb0af285a37dba4d23a6a/gpt4o/val.json",
+  "split": "validation",
+  "perClass": 50,
+  "seed": "42",
+  "minConfidence": 0,
+  "model": "jev-1.14.0",
+  "binary": true,
+  "responseModels": [
+    "jev-1.14.0"
+  ],
+  "metrics": {
+    "total": 100,
+    "confusion": {
+      "human": {
+        "human": 49,
+        "ai": 1,
+        "inconclusive": 0
+      },
+      "ai": {
+        "human": 41,
+        "ai": 9,
+        "inconclusive": 0
+      }
+    },
+    "humanFalsePositiveRate": 0.02,
+    "aiRecall": 0.18,
+    "aiPrecision": 0.9,
+    "inconclusiveRate": 0,
+    "coverage": 1
+  },
+  "results": [
+    {
+      "row": 415,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 266,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 191,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.66
+    },
+    {
+      "row": 88,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.78
+    },
+    {
+      "row": 653,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.54
+    },
+    {
+      "row": 456,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 542,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 775,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.8
+    },
+    {
+      "row": 660,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.76
+    },
+    {
+      "row": 129,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.96
+    },
+    {
+      "row": 188,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.7
+    },
+    {
+      "row": 384,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.8
+    },
+    {
+      "row": 136,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.58
+    },
+    {
+      "row": 1,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.76
+    },
+    {
+      "row": 484,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.44
+    },
+    {
+      "row": 861,
+      "gold": "human",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.1
+    },
+    {
+      "row": 216,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.54
+    },
+    {
+      "row": 154,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.76
+    },
+    {
+      "row": 491,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.84
+    },
+    {
+      "row": 601,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 45,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.74
+    },
+    {
+      "row": 145,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.12
+    },
+    {
+      "row": 453,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.76
+    },
+    {
+      "row": 395,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.9
+    },
+    {
+      "row": 677,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 630,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.78
+    },
+    {
+      "row": 194,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.32
+    },
+    {
+      "row": 462,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.16
+    },
+    {
+      "row": 441,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.58
+    },
+    {
+      "row": 766,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.72
+    },
+    {
+      "row": 469,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.8
+    },
+    {
+      "row": 465,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.48
+    },
+    {
+      "row": 331,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 607,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.64
+    },
+    {
+      "row": 580,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.22
+    },
+    {
+      "row": 114,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.54
+    },
+    {
+      "row": 474,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.84
+    },
+    {
+      "row": 682,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.22
+    },
+    {
+      "row": 378,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.18
+    },
+    {
+      "row": 53,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 671,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.68
+    },
+    {
+      "row": 291,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.72
+    },
+    {
+      "row": 245,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.88
+    },
+    {
+      "row": 818,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.66
+    },
+    {
+      "row": 149,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.74
+    },
+    {
+      "row": 86,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.78
+    },
+    {
+      "row": 228,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.42
+    },
+    {
+      "row": 206,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.88
+    },
+    {
+      "row": 520,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.5
+    },
+    {
+      "row": 234,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.36
+    },
+    {
+      "row": 438,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.24
+    },
+    {
+      "row": 612,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.38
+    },
+    {
+      "row": 600,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 879,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.48
+    },
+    {
+      "row": 292,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.16
+    },
+    {
+      "row": 680,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.12
+    },
+    {
+      "row": 84,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.66
+    },
+    {
+      "row": 222,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.2
+    },
+    {
+      "row": 344,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 41,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 150,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 472,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 535,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 361,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.84
+    },
+    {
+      "row": 126,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.6
+    },
+    {
+      "row": 360,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.38
+    },
+    {
+      "row": 390,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.26
+    },
+    {
+      "row": 429,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 13,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.88
+    },
+    {
+      "row": 106,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.4
+    },
+    {
+      "row": 503,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.28
+    },
+    {
+      "row": 64,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.76
+    },
+    {
+      "row": 380,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.5
+    },
+    {
+      "row": 231,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.44
+    },
+    {
+      "row": 385,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 599,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.94
+    },
+    {
+      "row": 140,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.7
+    },
+    {
+      "row": 699,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.78
+    },
+    {
+      "row": 406,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.72
+    },
+    {
+      "row": 546,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.7
+    },
+    {
+      "row": 355,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.72
+    },
+    {
+      "row": 160,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 421,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.9
+    },
+    {
+      "row": 389,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.9
+    },
+    {
+      "row": 779,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.9
+    },
+    {
+      "row": 522,
+      "gold": "ai",
+      "prediction": "ai",
+      "choice": "ai",
+      "confidence": 0.32
+    },
+    {
+      "row": 282,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.82
+    },
+    {
+      "row": 592,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.5
+    },
+    {
+      "row": 54,
+      "gold": "ai",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.34
+    },
+    {
+      "row": 777,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.74
+    },
+    {
+      "row": 589,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.5
+    },
+    {
+      "row": 443,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.9
+    },
+    {
+      "row": 289,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.84
+    },
+    {
+      "row": 325,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.86
+    },
+    {
+      "row": 477,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.64
+    },
+    {
+      "row": 681,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.44
+    },
+    {
+      "row": 405,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.96
+    },
+    {
+      "row": 657,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.44
+    },
+    {
+      "row": 877,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.92
+    },
+    {
+      "row": 815,
+      "gold": "human",
+      "prediction": "human",
+      "choice": "human",
+      "confidence": 0.52
+    }
+  ]
+}

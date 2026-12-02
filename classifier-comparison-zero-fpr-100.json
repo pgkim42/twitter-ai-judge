@@ -1,0 +1,1261 @@
+{
+  "trainingUrl": "https://huggingface.co/datasets/redasers/Unmasking-the-Imposters/resolve/48d1eee50c389d12f49bb0af285a37dba4d23a6a/gpt4o/train.json",
+  "trainingRows": 7086,
+  "excludedTrainOverlap": 2,
+  "sklearnVersion": "1.8.0",
+  "jevModel": "jev-1.14.0",
+  "jevPrompt": "balanced",
+  "validationMaxFpr": 0.0,
+  "models": {
+    "jev": {
+      "threshold": 0.53,
+      "validation": {
+        "aiDetected": 9,
+        "humanFlagged": 0,
+        "aiTotal": 50,
+        "humanTotal": 50,
+        "aiRecall": 0.18,
+        "humanFalsePositiveRate": 0.0,
+        "aiPrecision": 1.0
+      },
+      "test": {
+        "aiDetected": 4,
+        "humanFlagged": 2,
+        "aiTotal": 50,
+        "humanTotal": 50,
+        "aiRecall": 0.08,
+        "humanFalsePositiveRate": 0.04,
+        "aiPrecision": 0.6666666666666666,
+        "rocAuc": 0.7182000000000001
+      }
+    },
+    "charTfidf": {
+      "threshold": 0.6889888631759765,
+      "validation": {
+        "aiDetected": 26,
+        "humanFlagged": 0,
+        "aiTotal": 50,
+        "humanTotal": 50,
+        "aiRecall": 0.52,
+        "humanFalsePositiveRate": 0.0,
+        "aiPrecision": 1.0
+      },
+      "test": {
+        "aiDetected": 27,
+        "humanFlagged": 2,
+        "aiTotal": 50,
+        "humanTotal": 50,
+        "aiRecall": 0.54,
+        "humanFalsePositiveRate": 0.04,
+        "aiPrecision": 0.9310344827586207,
+        "rocAuc": 0.912
+      }
+    }
+  },
+  "samples": {
+    "validation": [
+      {
+        "row": 415,
+        "gold": 0,
+        "jevAiScore": 0.1,
+        "charTfidfAiScore": 0.24118138527756766
+      },
+      {
+        "row": 266,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.5272519338912676
+      },
+      {
+        "row": 191,
+        "gold": 0,
+        "jevAiScore": 0.24,
+        "charTfidfAiScore": 0.3426471796071861
+      },
+      {
+        "row": 88,
+        "gold": 1,
+        "jevAiScore": 0.17,
+        "charTfidfAiScore": 0.6644779127414042
+      },
+      {
+        "row": 653,
+        "gold": 0,
+        "jevAiScore": 0.28,
+        "charTfidfAiScore": 0.3058514350915018
+      },
+      {
+        "row": 456,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.5820520848282705
+      },
+      {
+        "row": 542,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.4590725865815093
+      },
+      {
+        "row": 775,
+        "gold": 0,
+        "jevAiScore": 0.12,
+        "charTfidfAiScore": 0.31618701703970453
+      },
+      {
+        "row": 660,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.49125298062626527
+      },
+      {
+        "row": 129,
+        "gold": 0,
+        "jevAiScore": 0.07,
+        "charTfidfAiScore": 0.19287058428646228
+      },
+      {
+        "row": 188,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.35669186774730155
+      },
+      {
+        "row": 384,
+        "gold": 1,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.5842805835754986
+      },
+      {
+        "row": 136,
+        "gold": 1,
+        "jevAiScore": 0.33,
+        "charTfidfAiScore": 0.7484264952106855
+      },
+      {
+        "row": 1,
+        "gold": 0,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.45113192427506776
+      },
+      {
+        "row": 484,
+        "gold": 1,
+        "jevAiScore": 0.31,
+        "charTfidfAiScore": 0.6778434992746012
+      },
+      {
+        "row": 861,
+        "gold": 0,
+        "jevAiScore": 0.5,
+        "charTfidfAiScore": 0.2641113242396633
+      },
+      {
+        "row": 216,
+        "gold": 1,
+        "jevAiScore": 0.29,
+        "charTfidfAiScore": 0.7457000554009503
+      },
+      {
+        "row": 154,
+        "gold": 1,
+        "jevAiScore": 0.26,
+        "charTfidfAiScore": 0.8257890911379933
+      },
+      {
+        "row": 491,
+        "gold": 0,
+        "jevAiScore": 0.18,
+        "charTfidfAiScore": 0.25194259599213037
+      },
+      {
+        "row": 601,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.15027736793055735
+      },
+      {
+        "row": 45,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.16239294949200686
+      },
+      {
+        "row": 145,
+        "gold": 0,
+        "jevAiScore": 0.44,
+        "charTfidfAiScore": 0.3123467008288642
+      },
+      {
+        "row": 453,
+        "gold": 0,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.28798561136234613
+      },
+      {
+        "row": 395,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.40495070088215684
+      },
+      {
+        "row": 677,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.3556211746847866
+      },
+      {
+        "row": 630,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.5530236269683363
+      },
+      {
+        "row": 194,
+        "gold": 1,
+        "jevAiScore": 0.39,
+        "charTfidfAiScore": 0.5398254933730546
+      },
+      {
+        "row": 462,
+        "gold": 1,
+        "jevAiScore": 0.58,
+        "charTfidfAiScore": 0.6537543339351297
+      },
+      {
+        "row": 441,
+        "gold": 0,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.5128226292421508
+      },
+      {
+        "row": 766,
+        "gold": 1,
+        "jevAiScore": 0.26,
+        "charTfidfAiScore": 0.8269546416462972
+      },
+      {
+        "row": 469,
+        "gold": 0,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.24691255076618487
+      },
+      {
+        "row": 465,
+        "gold": 0,
+        "jevAiScore": 0.32,
+        "charTfidfAiScore": 0.4395698368412587
+      },
+      {
+        "row": 331,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.34856094295263135
+      },
+      {
+        "row": 607,
+        "gold": 0,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.608277245448835
+      },
+      {
+        "row": 580,
+        "gold": 1,
+        "jevAiScore": 0.38,
+        "charTfidfAiScore": 0.81332562445677
+      },
+      {
+        "row": 114,
+        "gold": 1,
+        "jevAiScore": 0.27,
+        "charTfidfAiScore": 0.8215945585018982
+      },
+      {
+        "row": 474,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.8508022685222104
+      },
+      {
+        "row": 682,
+        "gold": 1,
+        "jevAiScore": 0.43,
+        "charTfidfAiScore": 0.31951133879581556
+      },
+      {
+        "row": 378,
+        "gold": 1,
+        "jevAiScore": 0.38,
+        "charTfidfAiScore": 0.519933815490498
+      },
+      {
+        "row": 53,
+        "gold": 0,
+        "jevAiScore": 0.1,
+        "charTfidfAiScore": 0.35747429495731436
+      },
+      {
+        "row": 671,
+        "gold": 0,
+        "jevAiScore": 0.23,
+        "charTfidfAiScore": 0.42432463760506156
+      },
+      {
+        "row": 291,
+        "gold": 0,
+        "jevAiScore": 0.18,
+        "charTfidfAiScore": 0.06600182169552457
+      },
+      {
+        "row": 245,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.376193855856473
+      },
+      {
+        "row": 818,
+        "gold": 1,
+        "jevAiScore": 0.27,
+        "charTfidfAiScore": 0.8542859930268483
+      },
+      {
+        "row": 149,
+        "gold": 0,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.12266087413425732
+      },
+      {
+        "row": 86,
+        "gold": 1,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.848439397667882
+      },
+      {
+        "row": 228,
+        "gold": 1,
+        "jevAiScore": 0.43,
+        "charTfidfAiScore": 0.84596534244397
+      },
+      {
+        "row": 206,
+        "gold": 1,
+        "jevAiScore": 0.12,
+        "charTfidfAiScore": 0.7995451178125821
+      },
+      {
+        "row": 520,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.34393014933608046
+      },
+      {
+        "row": 234,
+        "gold": 1,
+        "jevAiScore": 0.66,
+        "charTfidfAiScore": 0.7885039804617472
+      },
+      {
+        "row": 438,
+        "gold": 1,
+        "jevAiScore": 0.67,
+        "charTfidfAiScore": 0.8590103706942857
+      },
+      {
+        "row": 612,
+        "gold": 1,
+        "jevAiScore": 0.34,
+        "charTfidfAiScore": 0.8077556171581594
+      },
+      {
+        "row": 600,
+        "gold": 1,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.3001566454606489
+      },
+      {
+        "row": 879,
+        "gold": 0,
+        "jevAiScore": 0.3,
+        "charTfidfAiScore": 0.3351958968330904
+      },
+      {
+        "row": 292,
+        "gold": 1,
+        "jevAiScore": 0.53,
+        "charTfidfAiScore": 0.6889888631759765
+      },
+      {
+        "row": 680,
+        "gold": 1,
+        "jevAiScore": 0.46,
+        "charTfidfAiScore": 0.5958101144233511
+      },
+      {
+        "row": 84,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.7923699044115533
+      },
+      {
+        "row": 222,
+        "gold": 1,
+        "jevAiScore": 0.53,
+        "charTfidfAiScore": 0.7713074563835948
+      },
+      {
+        "row": 344,
+        "gold": 1,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.37856895184084577
+      },
+      {
+        "row": 41,
+        "gold": 0,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.0818506144864151
+      },
+      {
+        "row": 150,
+        "gold": 1,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.912135026654827
+      },
+      {
+        "row": 472,
+        "gold": 1,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.5729245106342031
+      },
+      {
+        "row": 535,
+        "gold": 0,
+        "jevAiScore": 0.07,
+        "charTfidfAiScore": 0.4067176558947539
+      },
+      {
+        "row": 361,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.34488830361634937
+      },
+      {
+        "row": 126,
+        "gold": 1,
+        "jevAiScore": 0.82,
+        "charTfidfAiScore": 0.6084157949700584
+      },
+      {
+        "row": 360,
+        "gold": 1,
+        "jevAiScore": 0.29,
+        "charTfidfAiScore": 0.47106031732259696
+      },
+      {
+        "row": 390,
+        "gold": 1,
+        "jevAiScore": 0.63,
+        "charTfidfAiScore": 0.7733304973486419
+      },
+      {
+        "row": 429,
+        "gold": 0,
+        "jevAiScore": 0.05,
+        "charTfidfAiScore": 0.3126029348786878
+      },
+      {
+        "row": 13,
+        "gold": 0,
+        "jevAiScore": 0.1,
+        "charTfidfAiScore": 0.46276737380376265
+      },
+      {
+        "row": 106,
+        "gold": 1,
+        "jevAiScore": 0.33,
+        "charTfidfAiScore": 0.45904195276805043
+      },
+      {
+        "row": 503,
+        "gold": 0,
+        "jevAiScore": 0.29,
+        "charTfidfAiScore": 0.09300268602731196
+      },
+      {
+        "row": 64,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.659053238671839
+      },
+      {
+        "row": 380,
+        "gold": 1,
+        "jevAiScore": 0.74,
+        "charTfidfAiScore": 0.7115856933740865
+      },
+      {
+        "row": 231,
+        "gold": 0,
+        "jevAiScore": 0.23,
+        "charTfidfAiScore": 0.09167029489273122
+      },
+      {
+        "row": 385,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.5144238483956542
+      },
+      {
+        "row": 599,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.3047848144948678
+      },
+      {
+        "row": 140,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.8975755695771305
+      },
+      {
+        "row": 699,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.22691417665845545
+      },
+      {
+        "row": 406,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.71249247107865
+      },
+      {
+        "row": 546,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.8821213490304496
+      },
+      {
+        "row": 355,
+        "gold": 0,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.1354007967883349
+      },
+      {
+        "row": 160,
+        "gold": 1,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.7114001454309539
+      },
+      {
+        "row": 421,
+        "gold": 0,
+        "jevAiScore": 0.1,
+        "charTfidfAiScore": 0.22235640869995846
+      },
+      {
+        "row": 389,
+        "gold": 0,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.3340932361538897
+      },
+      {
+        "row": 779,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.466048354242568
+      },
+      {
+        "row": 522,
+        "gold": 1,
+        "jevAiScore": 0.59,
+        "charTfidfAiScore": 0.7005577175681136
+      },
+      {
+        "row": 282,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.5642422061035539
+      },
+      {
+        "row": 592,
+        "gold": 1,
+        "jevAiScore": 0.34,
+        "charTfidfAiScore": 0.5582054757729806
+      },
+      {
+        "row": 54,
+        "gold": 1,
+        "jevAiScore": 0.39,
+        "charTfidfAiScore": 0.85384072843337
+      },
+      {
+        "row": 777,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.3473454441117098
+      },
+      {
+        "row": 589,
+        "gold": 0,
+        "jevAiScore": 0.27,
+        "charTfidfAiScore": 0.6803246818746258
+      },
+      {
+        "row": 443,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.07680060663331759
+      },
+      {
+        "row": 289,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.3055960533610827
+      },
+      {
+        "row": 325,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.24309277602298565
+      },
+      {
+        "row": 477,
+        "gold": 0,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.03248101056507977
+      },
+      {
+        "row": 681,
+        "gold": 0,
+        "jevAiScore": 0.28,
+        "charTfidfAiScore": 0.4874676490257301
+      },
+      {
+        "row": 405,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.2493387290801221
+      },
+      {
+        "row": 657,
+        "gold": 0,
+        "jevAiScore": 0.25,
+        "charTfidfAiScore": 0.054002699018414625
+      },
+      {
+        "row": 877,
+        "gold": 0,
+        "jevAiScore": 0.07,
+        "charTfidfAiScore": 0.14476612252757387
+      },
+      {
+        "row": 815,
+        "gold": 0,
+        "jevAiScore": 0.3,
+        "charTfidfAiScore": 0.6541792680882039
+      }
+    ],
+    "test": [
+      {
+        "row": 415,
+        "gold": 0,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.5913648262974728
+      },
+      {
+        "row": 266,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.641270762554956
+      },
+      {
+        "row": 191,
+        "gold": 0,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.03648339191517651
+      },
+      {
+        "row": 88,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.22803414956081614
+      },
+      {
+        "row": 653,
+        "gold": 0,
+        "jevAiScore": 0.47,
+        "charTfidfAiScore": 0.17247081692766042
+      },
+      {
+        "row": 456,
+        "gold": 1,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.6880451089345957
+      },
+      {
+        "row": 542,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.6526131338517065
+      },
+      {
+        "row": 775,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.6114213397208402
+      },
+      {
+        "row": 660,
+        "gold": 1,
+        "jevAiScore": 0.5,
+        "charTfidfAiScore": 0.5181631152275733
+      },
+      {
+        "row": 129,
+        "gold": 0,
+        "jevAiScore": 0.44,
+        "charTfidfAiScore": 0.3945950996602464
+      },
+      {
+        "row": 188,
+        "gold": 1,
+        "jevAiScore": 0.43,
+        "charTfidfAiScore": 0.9254860940251528
+      },
+      {
+        "row": 384,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.42195683820599184
+      },
+      {
+        "row": 136,
+        "gold": 1,
+        "jevAiScore": 0.36,
+        "charTfidfAiScore": 0.6471685178628579
+      },
+      {
+        "row": 1,
+        "gold": 0,
+        "jevAiScore": 0.26,
+        "charTfidfAiScore": 0.12525814916948153
+      },
+      {
+        "row": 484,
+        "gold": 1,
+        "jevAiScore": 0.28,
+        "charTfidfAiScore": 0.7365420154045368
+      },
+      {
+        "row": 861,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.2923287325426789
+      },
+      {
+        "row": 216,
+        "gold": 1,
+        "jevAiScore": 0.46,
+        "charTfidfAiScore": 0.894486853544612
+      },
+      {
+        "row": 154,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.6218068431457652
+      },
+      {
+        "row": 491,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.1532429326534807
+      },
+      {
+        "row": 601,
+        "gold": 0,
+        "jevAiScore": 0.1,
+        "charTfidfAiScore": 0.32047340894463805
+      },
+      {
+        "row": 45,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.384353758401492
+      },
+      {
+        "row": 145,
+        "gold": 0,
+        "jevAiScore": 0.39,
+        "charTfidfAiScore": 0.23648617384376297
+      },
+      {
+        "row": 453,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.30463086505474507
+      },
+      {
+        "row": 395,
+        "gold": 0,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.32898850922332856
+      },
+      {
+        "row": 677,
+        "gold": 0,
+        "jevAiScore": 0.35,
+        "charTfidfAiScore": 0.2736717440446408
+      },
+      {
+        "row": 630,
+        "gold": 1,
+        "jevAiScore": 0.45,
+        "charTfidfAiScore": 0.6780728669008298
+      },
+      {
+        "row": 194,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.8188360234531015
+      },
+      {
+        "row": 462,
+        "gold": 1,
+        "jevAiScore": 0.56,
+        "charTfidfAiScore": 0.5101028854467782
+      },
+      {
+        "row": 441,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.4164507586915084
+      },
+      {
+        "row": 766,
+        "gold": 1,
+        "jevAiScore": 0.35,
+        "charTfidfAiScore": 0.8337554590829993
+      },
+      {
+        "row": 469,
+        "gold": 0,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.33980934922435113
+      },
+      {
+        "row": 465,
+        "gold": 0,
+        "jevAiScore": 0.17,
+        "charTfidfAiScore": 0.43356890046072993
+      },
+      {
+        "row": 331,
+        "gold": 0,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.2500972288537225
+      },
+      {
+        "row": 607,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.9281400791579196
+      },
+      {
+        "row": 580,
+        "gold": 1,
+        "jevAiScore": 0.24,
+        "charTfidfAiScore": 0.8454013609116088
+      },
+      {
+        "row": 114,
+        "gold": 1,
+        "jevAiScore": 0.07,
+        "charTfidfAiScore": 0.5309277385540098
+      },
+      {
+        "row": 474,
+        "gold": 1,
+        "jevAiScore": 0.24,
+        "charTfidfAiScore": 0.717309461054598
+      },
+      {
+        "row": 682,
+        "gold": 1,
+        "jevAiScore": 0.34,
+        "charTfidfAiScore": 0.6934205732228246
+      },
+      {
+        "row": 378,
+        "gold": 1,
+        "jevAiScore": 0.18,
+        "charTfidfAiScore": 0.7516434921442132
+      },
+      {
+        "row": 53,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.2497583047224458
+      },
+      {
+        "row": 671,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.2818479709370558
+      },
+      {
+        "row": 291,
+        "gold": 0,
+        "jevAiScore": 0.18,
+        "charTfidfAiScore": 0.5089954174061232
+      },
+      {
+        "row": 245,
+        "gold": 0,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.22002565981100597
+      },
+      {
+        "row": 818,
+        "gold": 1,
+        "jevAiScore": 0.46,
+        "charTfidfAiScore": 0.7145453604699512
+      },
+      {
+        "row": 149,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.2772362619159998
+      },
+      {
+        "row": 86,
+        "gold": 1,
+        "jevAiScore": 0.53,
+        "charTfidfAiScore": 0.20823823653308454
+      },
+      {
+        "row": 228,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.41759634546444996
+      },
+      {
+        "row": 206,
+        "gold": 1,
+        "jevAiScore": 0.45,
+        "charTfidfAiScore": 0.9157578724332059
+      },
+      {
+        "row": 520,
+        "gold": 1,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.8954769808760911
+      },
+      {
+        "row": 234,
+        "gold": 1,
+        "jevAiScore": 0.31,
+        "charTfidfAiScore": 0.6075559217284102
+      },
+      {
+        "row": 438,
+        "gold": 1,
+        "jevAiScore": 0.23,
+        "charTfidfAiScore": 0.7024875840401748
+      },
+      {
+        "row": 612,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.7804839652266982
+      },
+      {
+        "row": 600,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.40223487912931966
+      },
+      {
+        "row": 879,
+        "gold": 0,
+        "jevAiScore": 0.12,
+        "charTfidfAiScore": 0.1812393087438179
+      },
+      {
+        "row": 292,
+        "gold": 1,
+        "jevAiScore": 0.24,
+        "charTfidfAiScore": 0.9145321550288575
+      },
+      {
+        "row": 680,
+        "gold": 1,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.4714766117262904
+      },
+      {
+        "row": 84,
+        "gold": 1,
+        "jevAiScore": 0.14,
+        "charTfidfAiScore": 0.5428599580716085
+      },
+      {
+        "row": 222,
+        "gold": 1,
+        "jevAiScore": 0.6,
+        "charTfidfAiScore": 0.8450577222125873
+      },
+      {
+        "row": 344,
+        "gold": 1,
+        "jevAiScore": 0.26,
+        "charTfidfAiScore": 0.9168690375398437
+      },
+      {
+        "row": 41,
+        "gold": 0,
+        "jevAiScore": 0.08,
+        "charTfidfAiScore": 0.17297503282197216
+      },
+      {
+        "row": 150,
+        "gold": 1,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.878860679030713
+      },
+      {
+        "row": 472,
+        "gold": 1,
+        "jevAiScore": 0.24,
+        "charTfidfAiScore": 0.6719447584385546
+      },
+      {
+        "row": 535,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.43441416604494004
+      },
+      {
+        "row": 361,
+        "gold": 0,
+        "jevAiScore": 0.56,
+        "charTfidfAiScore": 0.5438866698621756
+      },
+      {
+        "row": 126,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.9074940804825482
+      },
+      {
+        "row": 360,
+        "gold": 1,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.9087175132157643
+      },
+      {
+        "row": 390,
+        "gold": 1,
+        "jevAiScore": 0.19,
+        "charTfidfAiScore": 0.6460507893924826
+      },
+      {
+        "row": 429,
+        "gold": 0,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.1339189237317659
+      },
+      {
+        "row": 13,
+        "gold": 0,
+        "jevAiScore": 0.27,
+        "charTfidfAiScore": 0.28798432947242697
+      },
+      {
+        "row": 106,
+        "gold": 1,
+        "jevAiScore": 0.4,
+        "charTfidfAiScore": 0.7563001495452406
+      },
+      {
+        "row": 503,
+        "gold": 0,
+        "jevAiScore": 0.31,
+        "charTfidfAiScore": 0.18759630101232802
+      },
+      {
+        "row": 64,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.49577335156169094
+      },
+      {
+        "row": 380,
+        "gold": 1,
+        "jevAiScore": 0.43,
+        "charTfidfAiScore": 0.5341716839220627
+      },
+      {
+        "row": 231,
+        "gold": 0,
+        "jevAiScore": 0.07,
+        "charTfidfAiScore": 0.41093160581315114
+      },
+      {
+        "row": 385,
+        "gold": 0,
+        "jevAiScore": 0.25,
+        "charTfidfAiScore": 0.138809004688582
+      },
+      {
+        "row": 599,
+        "gold": 0,
+        "jevAiScore": 0.22,
+        "charTfidfAiScore": 0.33149682355777943
+      },
+      {
+        "row": 140,
+        "gold": 1,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.8404817257105848
+      },
+      {
+        "row": 699,
+        "gold": 0,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.5354180623558804
+      },
+      {
+        "row": 406,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.8256017083313238
+      },
+      {
+        "row": 546,
+        "gold": 1,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.7947136315679529
+      },
+      {
+        "row": 355,
+        "gold": 0,
+        "jevAiScore": 0.06,
+        "charTfidfAiScore": 0.42788220855706444
+      },
+      {
+        "row": 160,
+        "gold": 1,
+        "jevAiScore": 0.55,
+        "charTfidfAiScore": 0.6704418606363365
+      },
+      {
+        "row": 421,
+        "gold": 0,
+        "jevAiScore": 0.44,
+        "charTfidfAiScore": 0.22405380375397937
+      },
+      {
+        "row": 389,
+        "gold": 0,
+        "jevAiScore": 0.17,
+        "charTfidfAiScore": 0.14084162633992522
+      },
+      {
+        "row": 779,
+        "gold": 0,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.5188531603484697
+      },
+      {
+        "row": 522,
+        "gold": 1,
+        "jevAiScore": 0.33,
+        "charTfidfAiScore": 0.6712122365974704
+      },
+      {
+        "row": 282,
+        "gold": 1,
+        "jevAiScore": 0.12,
+        "charTfidfAiScore": 0.7179719053847163
+      },
+      {
+        "row": 592,
+        "gold": 1,
+        "jevAiScore": 0.2,
+        "charTfidfAiScore": 0.7742760104287719
+      },
+      {
+        "row": 54,
+        "gold": 1,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.7730194062403885
+      },
+      {
+        "row": 777,
+        "gold": 0,
+        "jevAiScore": 0.15,
+        "charTfidfAiScore": 0.21831100392655
+      },
+      {
+        "row": 589,
+        "gold": 0,
+        "jevAiScore": 0.71,
+        "charTfidfAiScore": 0.5634939390439463
+      },
+      {
+        "row": 443,
+        "gold": 0,
+        "jevAiScore": 0.16,
+        "charTfidfAiScore": 0.17796872693244994
+      },
+      {
+        "row": 289,
+        "gold": 0,
+        "jevAiScore": 0.06,
+        "charTfidfAiScore": 0.2810243003735559
+      },
+      {
+        "row": 325,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.3862826896601671
+      },
+      {
+        "row": 477,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.23564475364092685
+      },
+      {
+        "row": 681,
+        "gold": 0,
+        "jevAiScore": 0.21,
+        "charTfidfAiScore": 0.7349572562243587
+      },
+      {
+        "row": 405,
+        "gold": 0,
+        "jevAiScore": 0.09,
+        "charTfidfAiScore": 0.36122498969687955
+      },
+      {
+        "row": 657,
+        "gold": 0,
+        "jevAiScore": 0.13,
+        "charTfidfAiScore": 0.16863144744442318
+      },
+      {
+        "row": 877,
+        "gold": 0,
+        "jevAiScore": 0.06,
+        "charTfidfAiScore": 0.38571662375719257
+      },
+      {
+        "row": 815,
+        "gold": 0,
+        "jevAiScore": 0.11,
+        "charTfidfAiScore": 0.2893784007264601
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+.env
+.env.local
+/_workspace/
+/sentiment140.zip
+__pycache__/
